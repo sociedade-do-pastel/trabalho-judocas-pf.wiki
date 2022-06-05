@@ -137,4 +137,49 @@
 
 ## Buscar Aluno
 
+- #### Tabela de Cenários
+
+| Cenário 1 | fluxo principal  |                       |
+|-----------|------------------|-----------------------|
+| Cenário 2 | fluxo principal  | fluxo alternativo 4.a |
+
+
+- #### Tabela de Decisões
+
+| Id Cenário         | 1                | 2                     |
+|--------------------|------------------|-----------------------|
+| Registro FPIJ      | vale             | Não vale              |
+| Nome               | vale             | Não vale              |
+| Ação de Buscar     | Sim              | Sim                   |
+| Pós Condição       | Aluno encontrado | Aluno não encontrado  |
+| Resultados Obtidos | Aluno encontrado | Aluno não encontrado  |
+
+
+- #### Roteiros
+
+| Roteiro Cenário 1                                                         |
+|---------------------------------------------------------------------------|
+| 1.Assegure que está na tela Principal do Sistema                          |
+| 2.Assegure que já tenha aluno cadastrado no Sistema                       |
+| 3.Selecionar a opção "Buscar Aluno" no Menu Superior                      |
+| 4.Após abrir a aba "Buscar Aluno":                                        |
+| - Digitar o Registro FPIJ já cadastrado = 10                              |
+| - Digite o nome do Aluno já cadastrado = Felipe                           |
+| 5.Clicar no botão "Buscar"                                                |
+| - Verificar se as informações do aluno em questão foram exibidas na tela. |
+
+
+| Roteiro Cenário 2                                        |
+|----------------------------------------------------------|
+| 1.Assegure que está na tela Principal do Sistema         |
+| 2.Assegure que já tenha aluno cadastrado no Sistema      |
+| 3.Selecionar a opção "Buscar Aluno" no Menu Superior     |
+| 4.Após abrir a aba "Buscar Aluno":                       |
+| - Digitar o Registro FPIJ não cadastrado = abc           |
+| - Digite o nome do Aluno não cadastrado = 123456         |
+| 5.Clicar no botão "Buscar"                               |
+| - Verificar se realmente nenhum aluno é exibido na tela. |
+
+
+
 ## Atualizar Aluno
