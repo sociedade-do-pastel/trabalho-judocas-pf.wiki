@@ -28,109 +28,109 @@
 | Roteiro Cenário 1                                                        |
 |--------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                         |
-| 2.Selecionar a opção "Cadastrar Aluno" no Menu Superior                  |
+| 2.Selecione a opção "Cadastrar Aluno" no Menu Superior                  |
 | 3.Após abrir a aba "Cadastrar Aluno":                                    |
-| - Digitar o nome do aluno = João                                         |
-| - Digitar o Registro CBJ = 1234                                          |
-| - Digitar o CPF = 12345678910                                            |
-| - Digitar o E-mail = joaoteste@gmail.com                                 |
-| - Escolher a Data de Nascimento  = 19/02/1999                            |
-| - Digitar o número do RG = 123456789                                     |
-| - Digitar o Órgão Expeditor do RG = SSP                                  |
-| - Digitar o Telefone 1 = 11912345678                                     |
-| - Digitar o Telefone 2 = 11912345678                                     |
-| - Digitar a rua = Avenida Humberto de Alencar Castelo Branco             |
-| - Digitar o bairro = Assunção                                            |
-| - Digitar o número = 200                                                 |
-| - Digitar a Cidade = São Bernardo                                        |
-| - Digitar o Estado = São Paulo                                           |
-| - Digitar o CEP = 01234-567                                              |
-| - Selecionar o Professor = Calebe                                        |
-| - Selecionar a Entidade = Universidade                                   |
-| 4.Selecionar a aba "Faixas".                                             |
+| - Digite o nome do aluno = João                                         |
+| - Digite o Registro CBJ = 1234                                          |
+| - Digite o CPF = 12345678910                                            |
+| - Digite o E-mail = joaoteste@gmail.com                                 |
+| - Escolha a Data de Nascimento  = 19/02/1999                            |
+| - Digite o número do RG = 123456789                                     |
+| - Digite o Órgão Expeditor do RG = SSP                                  |
+| - Digite o Telefone 1 = 11912345678                                     |
+| - Digite o Telefone 2 = 11912345678                                     |
+| - Digite a rua = Avenida Humberto de Alencar Castelo Branco             |
+| - Digite o bairro = Assunção                                            |
+| - Digite o número = 200                                                 |
+| - Digite a Cidade = São Bernardo                                        |
+| - Digite o Estado = São Paulo                                           |
+| - Digite o CEP = 01234-567                                              |
+| - Selecione o Professor = Calebe                                        |
+| - Selecione a Entidade = Universidade                                   |
+| 4.Selecione a aba "Faixas".                                             |
 | 5.Após mostrada a aba "Faixas":                                          |
-| - Selecionar a cor = Branco                                              |
-| - Selecionar a Data de Entrega = 10/10/2020                              |
-| - Clicar no botão "Adicionar"                                            |
-| - Verificar se a faixa foi adicionada.                                   |
-| 6. Selecionar a aba "observações"                                        |
-| - Digitar as observações = Aluno empenhado                               |
-| 7.Clicar no botão "Cadastrar"                                            |
-| - Verificar se a mensagem "Aluno Cadastrado com sucesso!" foi mostrada.  |
-| - Verificar se a aba "Cadastrar Aluno" foi fechada                       |
-| - Verificar se o aluno foi cadastrado com sucesso.                       |
-| - Verificar se o sistema forneceu o número de filiação do aluno          |
+| - Selecione a cor = Branco                                              |
+| - Selecione a Data de Entrega = 10/10/2020                              |
+| - Clique no botão "Adicionar"                                            |
+| - Verifique se a faixa foi adicionada.                                   |
+| 6. Selecione a aba "observações"                                        |
+| - Digite as observações = Aluno empenhado                               |
+| 7.Clique no botão "Cadastrar"                                            |
+| - Verifique se a mensagem "Aluno Cadastrado com sucesso!" foi mostrada.  |
+| - Verifique se a aba "Cadastrar Aluno" foi fechada                       |
+| - Verifique se o aluno foi cadastrado com sucesso.                       |
+| - Verifique se o sistema forneceu o número de filiação do aluno          |
 
 
 | Roteiro Cenário 2                                                               |
 |---------------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                                |
-| 2.Selecionar a opção "Cadastrar Aluno" no Menu Superior                         |
+| 2.Selecione a opção "Cadastrar Aluno" no Menu Superior                         |
 | 3.Após abrir a aba "Cadastrar Aluno":                                           |
-| - Digitar o nome do aluno inválido = 123456                                     |
-| - Digitar o Registro CBJ inválido = Teste                                       |
-| - Digitar o CPF inválido = abcdefghij                                           |
-| - Digitar o E-mail = joaoteste@gmail.com                                        |
-| - Escolher a Data de Nascimento  = 19/02/1999                                   |
-| - Digitar o número do RG = 123456789                                            |
-| - Digitar o Órgão Expeditor do RG = SSP                                         |
-| - Digitar o Telefone 1 = 11912345678                                            |
-| - Digitar o Telefone 2 = 11912345678                                            |
-| - Digitar a rua = Avenida Humberto de Alencar Castelo Branco                    |
-| - Digitar o bairro = Assunção                                                   |
-| - Digitar o número = 200                                                        |
-| - Digitar a Cidade = São Bernardo                                               |
-| - Digitar o Estado = São Paulo                                                  |
-| - Digitar o CEP = 01234-567                                                     |
-| - Selecionar o Professor = Calebe                                               |
-| - Selecionar a Entidade = Universidade                                          |
-| 4.Selecionar a aba "Faixas".                                                    |
+| - Digite o nome do aluno inválido = 123456                                     |
+| - Digite o Registro CBJ inválido = Teste                                       |
+| - Digite o CPF inválido = abcdefghij                                           |
+| - Digite o E-mail = joaoteste@gmail.com                                        |
+| - Escolha a Data de Nascimento  = 19/02/1999                                   |
+| - Digite o número do RG = 123456789                                            |
+| - Digite o Órgão Expeditor do RG = SSP                                         |
+| - Digite o Telefone 1 = 11912345678                                            |
+| - Digite o Telefone 2 = 11912345678                                            |
+| - Digite a rua = Avenida Humberto de Alencar Castelo Branco                    |
+| - Digite o bairro = Assunção                                                   |
+| - Digite o número = 200                                                        |
+| - Digite a Cidade = São Bernardo                                               |
+| - Digite o Estado = São Paulo                                                  |
+| - Digite o CEP = 01234-567                                                     |
+| - Selecione o Professor = Calebe                                               |
+| - Selecione a Entidade = Universidade                                          |
+| 4.Selecione a aba "Faixas".                                                    |
 | 5.Após mostrada a aba "Faixas":                                                 |
-| - Selecionar a cor = Branco                                                     |
-| - Selecionar a Data de Entrega = 10/10/2020                                     |
-| - Clicar no botão "Adicionar"                                                   |
-| - Verificar se a faixa foi adicionada.                                          |
-| 6. Selecionar a aba "observações"                                               |
-| - Digitar as observações = Aluno empenhado                                      |
-| 7.Clicar no botão "Cadastrar"                                                   |
-| - Verificar se a mensagem "Ocorreu um erro ao cadastrar o aluno" foi mostrada.  |
-| - Verificar se a aba "Cadastrar Aluno" foi fechada                              |
-| - Verificar se o aluno realmente não foi cadastrado.                            |
+| - Selecione a cor = Branco                                                     |
+| - Selecione a Data de Entrega = 10/10/2020                                     |
+| - Clique no botão "Adicionar"                                                   |
+| - Verifique se a faixa foi adicionada.                                          |
+| 6. Selecione a aba "observações"                                               |
+| - Digite as observações = Aluno empenhado                                      |
+| 7.Clique no botão "Cadastrar"                                                   |
+| - Verifique se a mensagem "Ocorreu um erro ao cadastrar o aluno" foi mostrada.  |
+| - Verifique se a aba "Cadastrar Aluno" foi fechada                              |
+| - Verifique se o aluno realmente não foi cadastrado.                            |
 
 | Roteiro Cenário 3                                                               |
 |---------------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                                |
-| 2.Selecionar a opção "Cadastrar Aluno" no Menu Superior                         |
+| 2.Selecione a opção "Cadastrar Aluno" no Menu Superior                         |
 | 3.Após abrir a aba "Cadastrar Aluno":                                           |
-| - Não Digitar o nome do aluno=                                                  |
-| - Não Digitar o Registro CBJ=                                                   |
-| - Não Digitar o CPF =                                                           |
-| - Digitar o E-mail = joaoteste@gmail.com                                        |
-| - Escolher a Data de Nascimento  = 19/02/1999                                   |
-| - Digitar o número do RG = 123456789                                            |
-| - Digitar o Órgão Expeditor do RG = SSP                                         |
-| - Digitar o Telefone 1 = 11912345678                                            |
-| - Digitar o Telefone 2 = 11912345678                                            |
-| - Digitar a rua = Avenida Humberto de Alencar Castelo Branco                    |
-| - Digitar o bairro = Assunção                                                   |
-| - Digitar o número = 200                                                        |
-| - Digitar a Cidade = São Bernardo                                               |
-| - Digitar o Estado = São Paulo                                                  |
-| - Digitar o CEP = 01234-567                                                     |
-| - Selecionar o Professor = Calebe                                               |
-| - Selecionar a Entidade = Universidade                                          |
-| 4.Selecionar a aba "Faixas".                                                    |
+| - Não Digite o nome do aluno=                                                  |
+| - Não Digite o Registro CBJ=                                                   |
+| - Não Digite o CPF =                                                           |
+| - Digite o E-mail = joaoteste@gmail.com                                        |
+| - Escolha a Data de Nascimento  = 19/02/1999                                   |
+| - Digite o número do RG = 123456789                                            |
+| - Digite o Órgão Expeditor do RG = SSP                                         |
+| - Digite o Telefone 1 = 11912345678                                            |
+| - Digite o Telefone 2 = 11912345678                                            |
+| - Digite a rua = Avenida Humberto de Alencar Castelo Branco                    |
+| - Digite o bairro = Assunção                                                   |
+| - Digite o número = 200                                                        |
+| - Digite a Cidade = São Bernardo                                               |
+| - Digite o Estado = São Paulo                                                  |
+| - Digite o CEP = 01234-567                                                     |
+| - Selecione o Professor = Calebe                                               |
+| - Selecione a Entidade = Universidade                                          |
+| 4.Selecione a aba "Faixas".                                                    |
 | 5.Após mostrada a aba "Faixas":                                                 |
-| - Selecionar a cor = Branco                                                     |
-| - Selecionar a Data de Entrega = 10/10/2020                                     |
-| - Clicar no botão "Adicionar"                                                   |
-| - Verificar se a faixa foi adicionada.                                          |
-| 6. Selecionar a aba "observações"                                               |
-| - Digitar as observações = Aluno empenhado                                      |
+| - Selecione a cor = Branco                                                     |
+| - Selecione a Data de Entrega = 10/10/2020                                     |
+| - Clique no botão "Adicionar"                                                   |
+| - Verifique se a faixa foi adicionada.                                          |
+| 6. Selecione a aba "observações"                                               |
+| - Digite as observações = Aluno empenhado                                      |
 | 7.Clicar no botão "Cadastrar"                                                   |
-| - Verificar se a mensagem "Ocorreu um erro ao cadastrar o aluno" foi mostrada.  |
-| - Verificar se a aba "Cadastrar Aluno" foi fechada                              |
-| - Verificar se o aluno realmente não foi cadastrado.                            |
+| - Verifique se a mensagem "Ocorreu um erro ao cadastrar o aluno" foi mostrada.  |
+| - Verifique se a aba "Cadastrar Aluno" foi fechada                              |
+| - Verifique se o aluno realmente não foi cadastrado.                            |
 
 
  
@@ -161,25 +161,40 @@
 |---------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                          |
 | 2.Assegure que já tenha aluno cadastrado no Sistema                       |
-| 3.Selecionar a opção "Buscar Aluno" no Menu Superior                      |
+| 3.Selecione a opção "Buscar Aluno" no Menu Superior                       |
 | 4.Após abrir a aba "Buscar Aluno":                                        |
-| - Digitar o Registro FPIJ já cadastrado = 10                              |
+| - Digite o Registro FPIJ já cadastrado = 10                               |
 | - Digite o nome do Aluno já cadastrado = Felipe                           |
-| 5.Clicar no botão "Buscar"                                                |
-| - Verificar se as informações do aluno em questão foram exibidas na tela. |
+| 5.Clique no botão "Buscar"                                                |
+| - Verifique se as informações do aluno em questão foram exibidas na tela. |
 
 
 | Roteiro Cenário 2                                        |
 |----------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema         |
 | 2.Assegure que já tenha aluno cadastrado no Sistema      |
-| 3.Selecionar a opção "Buscar Aluno" no Menu Superior     |
+| 3.Selecione a opção "Buscar Aluno" no Menu Superior      |
 | 4.Após abrir a aba "Buscar Aluno":                       |
-| - Digitar o Registro FPIJ não cadastrado = abc           |
+| - Digite o Registro FPIJ não cadastrado = abc            |
 | - Digite o nome do Aluno não cadastrado = 123456         |
-| 5.Clicar no botão "Buscar"                               |
-| - Verificar se realmente nenhum aluno é exibido na tela. |
+| 5.Clique no botão "Buscar"                               |
+| - Verifique se realmente nenhum aluno é exibido na tela. |
 
 
 
 ## Atualizar Aluno
+
+- #### Tabela de Cenários
+
+| Cenário 1 | fluxo principal  |                        |
+|-----------|------------------|------------------------|
+| Cenário 2 | fluxo principal  | fluxo alternativo 3.a  |
+| Cenário 3 | fluxo principal  | fluxo alternativo 8.a  |
+| Cenário 4 | fluxo principal  | fluxo alternativo 8.b  |
+
+- #### Tabela de Decisões
+
+
+
+- #### Roteiros
+
