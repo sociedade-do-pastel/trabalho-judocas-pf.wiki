@@ -28,33 +28,33 @@
 | Roteiro Cenário 1                                                        |
 |--------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                         |
-| 2.Selecione a opção "Cadastrar Aluno" no Menu Superior                  |
+| 2.Selecione a opção "Cadastrar Aluno" no Menu Superior                   |
 | 3.Após abrir a aba "Cadastrar Aluno":                                    |
-| - Digite o nome do aluno = João                                         |
-| - Digite o Registro CBJ = 1234                                          |
-| - Digite o CPF = 12345678910                                            |
-| - Digite o E-mail = joaoteste@gmail.com                                 |
-| - Escolha a Data de Nascimento  = 19/02/1999                            |
-| - Digite o número do RG = 123456789                                     |
-| - Digite o Órgão Expeditor do RG = SSP                                  |
-| - Digite o Telefone 1 = 11912345678                                     |
-| - Digite o Telefone 2 = 11912345678                                     |
-| - Digite a rua = Avenida Humberto de Alencar Castelo Branco             |
-| - Digite o bairro = Assunção                                            |
-| - Digite o número = 200                                                 |
-| - Digite a Cidade = São Bernardo                                        |
-| - Digite o Estado = São Paulo                                           |
-| - Digite o CEP = 01234-567                                              |
-| - Selecione o Professor = Calebe                                        |
-| - Selecione a Entidade = Universidade                                   |
-| 4.Selecione a aba "Faixas".                                             |
+| - Digite o nome do aluno = João                                          |
+| - Digite o Registro CBJ = 1234                                           |
+| - Digite o CPF = 12345678910                                             |
+| - Digite o E-mail = joaoteste@gmail.com                                  |
+| - Escolha a Data de Nascimento  = 19/02/1999                             |
+| - Digite o número do RG = 123456789                                      |
+| - Digite o Órgão Expeditor do RG = SSP                                   | 
+| - Digite o Telefone 1 = 11912345678                                      | 
+| - Digite o Telefone 2 = 11912345678                                      |
+| - Digite a rua = Avenida Humberto de Alencar Castelo Branco              |
+| - Digite o bairro = Assunção                                             |
+| - Digite o número = 200                                                  |
+| - Digite a Cidade = São Bernardo                                         |
+| - Digite o Estado = São Paulo                                            |
+| - Digite o CEP = 01234-567                                               |
+| - Selecione o Professor = Calebe                                         |
+| - Selecione a Entidade = Universidade                                    |
+| 4.Selecione a aba "Faixas".                                              |
 | 5.Após mostrada a aba "Faixas":                                          |
-| - Selecione a cor = Branco                                              |
-| - Selecione a Data de Entrega = 10/10/2020                              |
+| - Selecione a cor = Branco                                               |
+| - Selecione a Data de Entrega = 10/10/2020                               |
 | - Clique no botão "Adicionar"                                            |
 | - Verifique se a faixa foi adicionada.                                   |
-| 6. Selecione a aba "observações"                                        |
-| - Digite as observações = Aluno empenhado                               |
+| 6. Selecione a aba "observações"                                         |
+| - Digite as observações = Aluno empenhado                                |
 | 7.Clique no botão "Cadastrar"                                            |
 | - Verifique se a mensagem "Aluno Cadastrado com sucesso!" foi mostrada.  |
 | - Verifique se a aba "Cadastrar Aluno" foi fechada                       |
@@ -65,33 +65,33 @@
 | Roteiro Cenário 2                                                               |
 |---------------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                                |
-| 2.Selecione a opção "Cadastrar Aluno" no Menu Superior                         |
+| 2.Selecione a opção "Cadastrar Aluno" no Menu Superior                          |
 | 3.Após abrir a aba "Cadastrar Aluno":                                           |
-| - Digite o nome do aluno inválido = 123456                                     |
-| - Digite o Registro CBJ inválido = Teste                                       |
-| - Digite o CPF inválido = abcdefghij                                           |
-| - Digite o E-mail = joaoteste@gmail.com                                        |
-| - Escolha a Data de Nascimento  = 19/02/1999                                   |
-| - Digite o número do RG = 123456789                                            |
-| - Digite o Órgão Expeditor do RG = SSP                                         |
-| - Digite o Telefone 1 = 11912345678                                            |
-| - Digite o Telefone 2 = 11912345678                                            |
-| - Digite a rua = Avenida Humberto de Alencar Castelo Branco                    |
-| - Digite o bairro = Assunção                                                   |
-| - Digite o número = 200                                                        |
-| - Digite a Cidade = São Bernardo                                               |
-| - Digite o Estado = São Paulo                                                  |
-| - Digite o CEP = 01234-567                                                     |
-| - Selecione o Professor = Calebe                                               |
-| - Selecione a Entidade = Universidade                                          |
-| 4.Selecione a aba "Faixas".                                                    |
+| - Digite o nome do aluno inválido = 123456                                      |
+| - Digite o Registro CBJ inválido = Teste                                        |
+| - Digite o CPF inválido = abcdefghij                                            |
+| - Digite o E-mail = joaoteste@gmail.com                                         |
+| - Escolha a Data de Nascimento  = 19/02/1999                                    |
+| - Digite o número do RG = 123456789                                             |
+| - Digite o Órgão Expeditor do RG = SSP                                          |
+| - Digite o Telefone 1 = 11912345678                                             |
+| - Digite o Telefone 2 = 11912345678                                             |
+| - Digite a rua = Avenida Humberto de Alencar Castelo Branco                     |
+| - Digite o bairro = Assunção                                                    |
+| - Digite o número = 200                                                         |
+| - Digite a Cidade = São Bernardo                                                |
+| - Digite o Estado = São Paulo                                                   |
+| - Digite o CEP = 01234-567                                                      |
+| - Selecione o Professor = Calebe                                                |
+| - Selecione a Entidade = Universidade                                           |
+| 4.Selecione a aba "Faixas".                                                     |
 | 5.Após mostrada a aba "Faixas":                                                 |
-| - Selecione a cor = Branco                                                     |
-| - Selecione a Data de Entrega = 10/10/2020                                     |
+| - Selecione a cor = Branco                                                      |
+| - Selecione a Data de Entrega = 10/10/2020                                      |
 | - Clique no botão "Adicionar"                                                   |
 | - Verifique se a faixa foi adicionada.                                          |
-| 6. Selecione a aba "observações"                                               |
-| - Digite as observações = Aluno empenhado                                      |
+| 6. Selecione a aba "observações"                                                |
+| - Digite as observações = Aluno empenhado                                       |
 | 7.Clique no botão "Cadastrar"                                                   |
 | - Verifique se a mensagem "Ocorreu um erro ao cadastrar o aluno" foi mostrada.  |
 | - Verifique se a aba "Cadastrar Aluno" foi fechada                              |
@@ -100,33 +100,33 @@
 | Roteiro Cenário 3                                                               |
 |---------------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                                |
-| 2.Selecione a opção "Cadastrar Aluno" no Menu Superior                         |
+| 2.Selecione a opção "Cadastrar Aluno" no Menu Superior                          |
 | 3.Após abrir a aba "Cadastrar Aluno":                                           |
-| - Não Digite o nome do aluno=                                                  |
-| - Não Digite o Registro CBJ=                                                   |
-| - Não Digite o CPF =                                                           |
-| - Digite o E-mail = joaoteste@gmail.com                                        |
-| - Escolha a Data de Nascimento  = 19/02/1999                                   |
-| - Digite o número do RG = 123456789                                            |
-| - Digite o Órgão Expeditor do RG = SSP                                         |
-| - Digite o Telefone 1 = 11912345678                                            |
-| - Digite o Telefone 2 = 11912345678                                            |
-| - Digite a rua = Avenida Humberto de Alencar Castelo Branco                    |
-| - Digite o bairro = Assunção                                                   |
-| - Digite o número = 200                                                        |
-| - Digite a Cidade = São Bernardo                                               |
-| - Digite o Estado = São Paulo                                                  |
-| - Digite o CEP = 01234-567                                                     |
-| - Selecione o Professor = Calebe                                               |
-| - Selecione a Entidade = Universidade                                          |
-| 4.Selecione a aba "Faixas".                                                    |
+| - Não Digite o nome do aluno=                                                   |
+| - Não Digite o Registro CBJ=                                                    |
+| - Não Digite o CPF =                                                            |
+| - Digite o E-mail = joaoteste@gmail.com                                         |
+| - Escolha a Data de Nascimento  = 19/02/1999                                    |
+| - Digite o número do RG = 123456789                                             |
+| - Digite o Órgão Expeditor do RG = SSP                                          |
+| - Digite o Telefone 1 = 11912345678                                             |
+| - Digite o Telefone 2 = 11912345678                                             |
+| - Digite a rua = Avenida Humberto de Alencar Castelo Branco                     |
+| - Digite o bairro = Assunção                                                    |
+| - Digite o número = 200                                                         |
+| - Digite a Cidade = São Bernardo                                                |
+| - Digite o Estado = São Paulo                                                   |
+| - Digite o CEP = 01234-567                                                      |
+| - Selecione o Professor = Calebe                                                |
+| - Selecione a Entidade = Universidade                                           |
+| 4.Selecione a aba "Faixas".                                                     |
 | 5.Após mostrada a aba "Faixas":                                                 |
-| - Selecione a cor = Branco                                                     |
-| - Selecione a Data de Entrega = 10/10/2020                                     |
+| - Selecione a cor = Branco                                                      |
+| - Selecione a Data de Entrega = 10/10/2020                                      |
 | - Clique no botão "Adicionar"                                                   |
 | - Verifique se a faixa foi adicionada.                                          |
-| 6. Selecione a aba "observações"                                               |
-| - Digite as observações = Aluno empenhado                                      |
+| 6. Selecione a aba "observações"                                                |
+| - Digite as observações = Aluno empenhado                                       |
 | 7.Clicar no botão "Cadastrar"                                                   |
 | - Verifique se a mensagem "Ocorreu um erro ao cadastrar o aluno" foi mostrada.  |
 | - Verifique se a aba "Cadastrar Aluno" foi fechada                              |
@@ -226,17 +226,17 @@
 | - Digite o nome do Aluno = Pedro                                                     |
 | 5.Clique no botão "Buscar"                                                           |
 | - Verifique se foi exibido na tela o aluno pesquisado                                |
-| 6. Selecione o aluno que deseja atualizar                                           |
+| 6. Selecione o aluno que deseja atualizar                                            |
 | - Verifique se foi aberta a aba "Atualizar Aluno" com os dados do aluno selecionado  |
 | 7.Após abrir a aba "Atualizar Aluno":                                                |
-| - Digite o nome do aluno = João                                                     |
-| - Digite o Registro CBJ = 1234                                                      |
-| - Digite o CPF = 12345678910                                                        |
-| - Digite o E-mail = joaoteste@gmail.com                                             |
-| - Escolha a Data de Nascimento  = 19/02/1999                                        |
-| - Digite o número do RG = 123456789                                                 |
-| - Digite o Órgão Expeditor do RG = SSP                                              |
-| - Digite o Telefone 1 = 11912345678                                                 |
+| - Digite o nome do aluno = João                                                      |
+| - Digite o Registro CBJ = 1234                                                       |
+| - Digite o CPF = 12345678910                                                         |
+| - Digite o E-mail = joaoteste@gmail.com                                              |
+| - Escolha a Data de Nascimento  = 19/02/1999                                         |
+| - Digite o número do RG = 123456789                                                  |
+| - Digite o Órgão Expeditor do RG = SSP                                               |
+| - Digite o Telefone 1 = 11912345678                                                  |
 | 8.Clique no botão "Atualizar"                                                        |
 | - Verifique se a mensagem "Aluno atualizado com sucesso!" foi mostrada.              |
 | - Verifique se a aba "Atualizar Aluno" foi fechada                                   |
@@ -247,24 +247,24 @@
 |--------------------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                                     |
 | 2.Assegure que já tenha aluno cadastrado no Sistema                                  |
-| 3.Selecione a opção "Atualizar Aluno" no Menu Superior                              |
+| 3.Selecione a opção "Atualizar Aluno" no Menu Superior                               |
 | - Verifique se foi exibido a tela "Buscar Aluno"                                     |
 | 4.Após abrir a aba "Buscar Aluno":                                                   |
-| - Não preencha o Registro FPIJ do aluno                                             |
-| - Digite o nome do Aluno = Pedro                                                    |
+| - Não preencha o Registro FPIJ do aluno                                              |
+| - Digite o nome do Aluno = Pedro                                                     |
 | 5.Clique no botão "Buscar"                                                           |
 | - Verifique se foi exibido na tela os possíveis alunos encontrados.                  |
-| 6. Selecione o aluno que deseja atualizar                                           |
+| 6. Selecione o aluno que deseja atualizar                                            |
 | - Verifique se foi aberta a aba "Atualizar Aluno" com os dados do aluno selecionado  |
 | 7.Após abrir a aba "Atualizar Aluno":                                                |
-| - Digite o nome do aluno = João                                                     |
-| - Digite o Registro CBJ = 1234                                                      |
-| - Digite o CPF = 12345678910                                                        |
-| - Digite o E-mail = joaoteste@gmail.com                                             |
-| - Escolha a Data de Nascimento  = 19/02/1999                                        |
-| - Digite o número do RG = 123456789                                                 |
-| - Digite o Órgão Expeditor do RG = SSP                                              |
-| - Digite o Telefone 1 = 11912345678                                                 |
+| - Digite o nome do aluno = João                                                      |
+| - Digite o Registro CBJ = 1234                                                       |
+| - Digite o CPF = 12345678910                                                         |
+| - Digite o E-mail = joaoteste@gmail.com                                              |
+| - Escolha a Data de Nascimento  = 19/02/1999                                         |
+| - Digite o número do RG = 123456789                                                  |
+| - Digite o Órgão Expeditor do RG = SSP                                               |
+| - Digite o Telefone 1 = 11912345678                                                  |
 | 8.Clique no botão "Atualizar"                                                        |
 | - Verifique se a mensagem "Aluno atualizado com sucesso!" foi mostrada.              |
 | - Verifique se a aba "Atualizar Aluno" foi fechada                                   |
@@ -275,24 +275,24 @@
 |--------------------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                                     |
 | 2.Assegure que já tenha aluno cadastrado no Sistema                                  |
-| 3.Selecione a opção "Atualizar Aluno" no Menu Superior                              |
+| 3.Selecione a opção "Atualizar Aluno" no Menu Superior                               |
 | - Verifique se foi exibido a tela "Buscar Aluno"                                     |
 | 4.Após abrir a aba "Buscar Aluno":                                                   |
-| - Digite o Registro FPIJ do aluno = 10                                              |
-| - Digite o nome do Aluno = Pedro                                                    |
+| - Digite o Registro FPIJ do aluno = 10                                               |
+| - Digite o nome do Aluno = Pedro                                                     |
 | 5.Clique no botão "Buscar"                                                           |
 | - Verifique se foi exibido na tela o aluno pesquisado                                |
-| 6. Selecione o aluno que deseja atualizar                                           |
+| 6. Selecione o aluno que deseja atualizar                                            |
 | - Verifique se foi aberta a aba "Atualizar Aluno" com os dados do aluno selecionado  |
 | 7.Após abrir a aba "Atualizar Aluno":                                                |
-| - Digite o nome do aluno não válido = 50106070                                      |
-| - Digite o Registro CBJ não válido = ahahah                                         |
-| - Digite o CPF não válido = abcdefghijk                                             |
-| - Digite o E-mail = joaoteste@gmail.com                                             |
-| - Escolha a Data de Nascimento  = 19/02/1999                                        |
-| - Digite o número do RG = 123456789                                                 |
-| - Digite o Órgão Expeditor do RG = SSP                                              |
-| - Digite o Telefone 1 = 11912345678                                                 |
+| - Digite o nome do aluno não válido = 50106070                                       |
+| - Digite o Registro CBJ não válido = ahahah                                          |
+| - Digite o CPF não válido = abcdefghijk                                              |
+| - Digite o E-mail = joaoteste@gmail.com                                              |
+| - Escolha a Data de Nascimento  = 19/02/1999                                         |
+| - Digite o número do RG = 123456789                                                  |
+| - Digite o Órgão Expeditor do RG = SSP                                               |
+| - Digite o Telefone 1 = 11912345678                                                  |
 | 8.Clique no botão "Atualizar"                                                        |
 | - Verifique se a mensagem "Ocorreu um erro ao atualizar o aluno" foi mostrada.       |
 | - Verifique se a aba "Atualizar Aluno" foi fechada                                   |
@@ -303,24 +303,24 @@
 |--------------------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                                     |
 | 2.Assegure que já tenha aluno cadastrado no Sistema                                  |
-| 3.Selecione a opção "Atualizar Aluno" no Menu Superior                              |
+| 3.Selecione a opção "Atualizar Aluno" no Menu Superior                               |
 | - Verifique se foi exibido a tela "Buscar Aluno"                                     |
 | 4.Após abrir a aba "Buscar Aluno":                                                   |
-| - Digite o Registro FPIJ do aluno = 10                                              |
-| - Digite o nome do Aluno = Pedro                                                    |
+| - Digite o Registro FPIJ do aluno = 10                                               |
+| - Digite o nome do Aluno = Pedro                                                     |
 | 5.Clique no botão "Buscar"                                                           |
 | - Verifique se foi exibido na tela o aluno pesquisado                                |
-| 6. Selecione o aluno que deseja atualizar                                           |
+| 6. Selecione o aluno que deseja atualizar                                            |
 | - Verifique se foi aberta a aba "Atualizar Aluno" com os dados do aluno selecionado  |
 | 7.Após abrir a aba "Atualizar Aluno":                                                |
-| - Deixe o nome do aluno vazio                                                       |
-| - Deixe o Registro CBJ vazio                                                        |
-| - Deixe o CPF vazio                                                                 |
-| - Digite o E-mail = joaoteste@gmail.com                                             |
-| - Escolha a Data de Nascimento  = 19/02/1999                                        |
-| - Digite o número do RG = 123456789                                                 |
-| - Digite o Órgão Expeditor do RG = SSP                                              |
-| - Digite o Telefone 1 = 11912345678                                                 |
+| - Deixe o nome do aluno vazio                                                        |
+| - Deixe o Registro CBJ vazio                                                         |
+| - Deixe o CPF vazio                                                                  |
+| - Digite o E-mail = joaoteste@gmail.com                                              |
+| - Escolha a Data de Nascimento  = 19/02/1999                                         |
+| - Digite o número do RG = 123456789                                                  |
+| - Digite o Órgão Expeditor do RG = SSP                                               |
+| - Digite o Telefone 1 = 11912345678                                                  |
 | 8.Clique no botão "Atualizar"                                                        |
 | - Verifique se a mensagem "Ocorreu um erro ao atualizar o aluno" foi mostrada.       |
 | - Verifique se a aba "Atualizar Aluno" foi fechada                                   |
