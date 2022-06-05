@@ -362,36 +362,36 @@
 | Roteiro Cenário 1                                                              |
 |--------------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                               |
-| 2.Selecione a opção "Cadastrar Professor" no Menu Superior                    |
+| 2.Selecione a opção "Cadastrar Professor" no Menu Superior                     |
 | 3.Após abrir a tela de confirmação "O professor já tem cadastro como Aluno?":  |
-| - Selecione a opção "Não"                                                     |
+| - Selecione a opção "Não"                                                      |
 | - Verifique se a tela de confirmação foi fechada                               |
 | - Verifique se a aba "Cadastrar Professor" foi aberta                          |
 | 4. Após abrir a aba "Cadastrar Professor"                                      |
-| - Digite o nome do professor = João                                           |
-| - Digite o Registro CBJ = 1234                                                |
-| - Digite o CPF = 12345678910                                                  |
-| - Digite o E-mail = joaoteste@gmail.com                                       |
-| - Escolha a Data de Nascimento  = 19/02/1999                                  |
-| - Digite o número do RG = 123456789                                           |
-| - Digite o Órgão Expeditor do RG = SSP                                        |
-| - Digite o Telefone 1 = 11912345678                                           |
-| - Digite o Telefone 2 = 11912345678                                           |
-| - Digite a rua = Rua da FEI                                                   |
-| - Digite o bairro = FEI                                                       |
-| - Digite o número = 200                                                       |
-| - Digite a Cidade = São Bernardo                                              |
-| - Digite o Estado = São Paulo                                                 |
-| - Digite o CEP = 01234-567                                                    |
-| - Selecione a Entidade = Universidade                                         |
-| 4.Selecione a aba "Faixas".                                                   |
+| - Digite o nome do professor = João                                            |
+| - Digite o Registro CBJ = 1234                                                 |
+| - Digite o CPF = 12345678910                                                   |
+| - Digite o E-mail = joaoteste@gmail.com                                        |
+| - Escolha a Data de Nascimento  = 19/02/1999                                   |
+| - Digite o número do RG = 123456789                                            |
+| - Digite o Órgão Expeditor do RG = SSP                                         |
+| - Digite o Telefone 1 = 11912345678                                            |
+| - Digite o Telefone 2 = 11912345678                                            |
+| - Digite a rua = Rua da FEI                                                    |
+| - Digite o bairro = FEI                                                        |
+| - Digite o número = 200                                                        |
+| - Digite a Cidade = São Bernardo                                               |
+| - Digite o Estado = São Paulo                                                  |
+| - Digite o CEP = 01234-567                                                     |
+| - Selecione a Entidade = Universidade                                          |
+| 4.Selecione a aba "Faixas".                                                    |
 | 5.Após mostrada a aba "Faixas":                                                |
-| - Selecione a cor = Preta                                                     |
-| - Selecione a Data de Entrega = 10/10/2000                                    |
+| - Selecione a cor = Preta                                                      |
+| - Selecione a Data de Entrega = 10/10/2000                                     |
 | - Clique no botão "Adicionar"                                                  |
 | - Verifique se a faixa foi adicionada.                                         |
-| 6. Selecione a aba "observações"                                              |
-| - Digite as observações = Professor com experiência                           |
+| 6. Selecione a aba "observações"                                               |
+| - Digite as observações = Professor com experiência                            |
 | 7.Clique no botão "Cadastrar"                                                  |
 | - Verifique se a mensagem "Professor Cadastrado com sucesso!" foi mostrada.    |
 | - Verifique se a aba "Cadastrar Professor" foi fechada                         |
@@ -402,49 +402,49 @@
 | Roteiro Cenário 2                                                               |
 |---------------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                                |
-| 2.Selecione a opção "Cadastrar Professor" no Menu Superior                     |
+| 2.Selecione a opção "Cadastrar Professor" no Menu Superior                      |
 | 3.Após abrir a tela de confirmação "O professor já tem cadastro como Aluno?":   |
-| - Selecione a opção "Sim"                                                      |
+| - Selecione a opção "Sim"                                                       |
 | 4.Após abrir a tela "Buscar professor":                                         |
-| - Digite o Registro FPIJ = 123                                                 |
-| - Digite o nome  = João                                                        |
+| - Digite o Registro FPIJ = 123                                                  |
+| - Digite o nome  = João                                                         |
 | - Verifique se não foi exibido nenhum professor na tela, pois não o encontrou.  |
-| 5.Feche a tela "Busca professor"                                               |
+| 5.Feche a tela "Busca professor"                                                |
 
 
 | Roteiro Cenário 3                                                                   |
 |-------------------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                                    |
-| 2.Selecione a opção "Cadastrar Professor" no Menu Superior                         |
+| 2.Selecione a opção "Cadastrar Professor" no Menu Superior                          |
 | 3.Após abrir a tela de confirmação "O professor já tem cadastro como Aluno?":       |
-| - Selecione a opção "Não"                                                          |
+| - Selecione a opção "Não"                                                           |
 | - Verifique se a tela de confirmação foi fechada                                    |
 | - Verifique se a aba "Cadastrar Professor" foi aberta                               |
 | 4. Após abrir a aba "Cadastrar Professor"                                           |
-| - Digite o nome do professor inválido = 6564666                                    |
-| - Digite o Registro CBJ inválido = testando                                        |
-| - Digite o CPF inválido = loremipson                                               |
-| - Digite o E-mail = joaoteste@gmail.com                                            |
-| - Escolha a Data de Nascimento  = 19/02/1999                                       |
-| - Digite o número do RG = 123456789                                                |
-| - Digite o Órgão Expeditor do RG = SSP                                             |
-| - Digite o Telefone 1 = 11912345678                                                |
-| - Digite o Telefone 2 = 11912345678                                                |
-| - Digite a rua = Rua da FEI                                                        |
-| - Digite o bairro = FEI                                                            |
-| - Digite o número = 200                                                            |
-| - Digite a Cidade = São Bernardo                                                   |
-| - Digite o Estado = São Paulo                                                      |
-| - Digite o CEP = 01234-567                                                         |
-| - Selecione a Entidade = Universidade                                              |
-| 4.Selecione a aba "Faixas".                                                        |
+| - Digite o nome do professor inválido = 6564666                                     |
+| - Digite o Registro CBJ inválido = testando                                         |
+| - Digite o CPF inválido = loremipson                                                |
+| - Digite o E-mail = joaoteste@gmail.com                                             |
+| - Escolha a Data de Nascimento  = 19/02/1999                                        |
+| - Digite o número do RG = 123456789                                                 |
+| - Digite o Órgão Expeditor do RG = SSP                                              |
+| - Digite o Telefone 1 = 11912345678                                                 |
+| - Digite o Telefone 2 = 11912345678                                                 |
+| - Digite a rua = Rua da FEI                                                         |
+| - Digite o bairro = FEI                                                             |
+| - Digite o número = 200                                                             |
+| - Digite a Cidade = São Bernardo                                                    |
+| - Digite o Estado = São Paulo                                                       |
+| - Digite o CEP = 01234-567                                                          |
+| - Selecione a Entidade = Universidade                                               |
+| 4.Selecione a aba "Faixas".                                                         |
 | 5.Após mostrada a aba "Faixas":                                                     |
-| - Selecione a cor = Preta                                                          |
-| - Selecione a Data de Entrega = 10/10/2000                                         |
+| - Selecione a cor = Preta                                                           |
+| - Selecione a Data de Entrega = 10/10/2000                                          |
 | - Clique no botão "Adicionar"                                                       |
 | - Verifique se a faixa foi adicionada.                                              |
-| 6. Selecione a aba "observações"                                                   |
-| - Digite as observações = Professor com experiência                                |
+| 6. Selecione a aba "observações"                                                    |
+| - Digite as observações = Professor com experiência                                 |
 | 7.Clique no botão "Cadastrar"                                                       |
 | - Verifique se a mensagem "Ocorreu um erro no cadastro do professor" foi mostrada.  |
 | - Verifique se a aba "Cadastrar Professor" foi fechada                              |
@@ -454,36 +454,36 @@
 | Roteiro Cenário 4                                                                   |
 |-------------------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                                    |
-| 2.Selecione a opção "Cadastrar Professor" no Menu Superior                         |
+| 2.Selecione a opção "Cadastrar Professor" no Menu Superior                          |
 | 3.Após abrir a tela de confirmação "O professor já tem cadastro como Aluno?":       |
-| - Selecione a opção "Não"                                                          |
+| - Selecione a opção "Não"                                                           |
 | - Verifique se a tela de confirmação foi fechada                                    |
 | - Verifique se a aba "Cadastrar Professor" foi aberta                               |
 | 4. Após abrir a aba "Cadastrar Professor"                                           |
-| - Digite o nome do professor vazio = 6564666                                       |
-| - Digite o Registro CBJ vazio = testando                                           |
-| - Digite o CPF vazio = loremipson                                                  |
-| - Digite o E-mail = joaoteste@gmail.com                                            |
-| - Escolha a Data de Nascimento  = 19/02/1999                                       |
-| - Digite o número do RG = 123456789                                                |
-| - Digite o Órgão Expeditor do RG = SSP                                             |
-| - Digite o Telefone 1 = 11912345678                                                |
-| - Digite o Telefone 2 = 11912345678                                                |
-| - Digite a rua = Rua da FEI                                                        |
-| - Digite o bairro = FEI                                                            |
-| - Digite o número = 200                                                            |
-| - Digite a Cidade = São Bernardo                                                   |
-| - Digite o Estado = São Paulo                                                      |
-| - Digite o CEP = 01234-567                                                         |
-| - Selecione a Entidade = Universidade                                              |
-| 4.Selecione a aba "Faixas".                                                        |
+| - Digite o nome do professor vazio = 6564666                                        |
+| - Digite o Registro CBJ vazio = testando                                            |
+| - Digite o CPF vazio = loremipson                                                   |
+| - Digite o E-mail = joaoteste@gmail.com                                             |
+| - Escolha a Data de Nascimento  = 19/02/1999                                        |
+| - Digite o número do RG = 123456789                                                 |
+| - Digite o Órgão Expeditor do RG = SSP                                              |
+| - Digite o Telefone 1 = 11912345678                                                 |
+| - Digite o Telefone 2 = 11912345678                                                 |
+| - Digite a rua = Rua da FEI                                                         |
+| - Digite o bairro = FEI                                                             |
+| - Digite o número = 200                                                             |
+| - Digite a Cidade = São Bernardo                                                    |
+| - Digite o Estado = São Paulo                                                       |
+| - Digite o CEP = 01234-567                                                          |
+| - Selecione a Entidade = Universidade                                               |
+| 4.Selecione a aba "Faixas".                                                         |
 | 5.Após mostrada a aba "Faixas":                                                     |
-| - Selecione a cor = Preta                                                          |
-| - Selecione a Data de Entrega = 10/10/2000                                         |
+| - Selecione a cor = Preta                                                           |
+| - Selecione a Data de Entrega = 10/10/2000                                          |
 | - Clique no botão "Adicionar"                                                       |
-| - Verifice se a faixa foi adicionada.                                              |
-| 6. Selecione a aba "observações"                                                   |
-| - Digite as observações = Professor com experiência                                |
+| - Verifice se a faixa foi adicionada.                                               |
+| 6. Selecione a aba "observações"                                                    |
+| - Digite as observações = Professor com experiência                                 |
 | 7.Clique no botão "Cadastrar"                                                       |
 | - Verifique se a mensagem "Ocorreu um erro no cadastro do professor" foi mostrada.  |
 | - Verifique se a aba "Cadastrar Professor" foi fechada                              |
@@ -575,24 +575,24 @@
 |----------------------------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                                             |
 | 2.Assegure que já tenha professor cadastrado no Sistema                                      |
-| 3.Selecione a opção "Atualizar Professor" no Menu Superior                                  |
+| 3.Selecione a opção "Atualizar Professor" no Menu Superior                                   |
 | - Verifique se foi exibido a tela "Buscar Professor"                                         |
 | 4.Após abrir a aba "Buscar Aluno":                                                           |
-| - Digite o Registro FPIJ do Professor = 10                                                  |
-| - Digite o nome do Professor = Calebe                                                       |
+| - Digite o Registro FPIJ do Professor = 10                                                   |
+| - Digite o nome do Professor = Calebe                                                        |
 | 5.Clique no botão "Buscar"                                                                   |
 | - Verifique se foi exibido na tela o professor pesquisado                                    |
-| 6. Selecione o professor que deseja atualizar                                               |
+| 6. Selecione o professor que deseja atualizar                                                |
 | - Verifique se foi aberta a aba "Atualizar Professor" com os dados do professor selecionado  |
 | 7.Após abrir a aba "Atualizar Professor":                                                    |
-| - Digite o nome do professor = João                                                         |
-| - Digite o Registro CBJ = 1234                                                              |
-| - Digite o CPF = 12345678910                                                                |
-| - Digite o E-mail = joaoteste@gmail.com                                                     |
-| - Escolha a Data de Nascimento  = 19/02/1999                                                |
-| - Digite o número do RG = 123456789                                                         |
-| - Digite o Órgão Expeditor do RG = SSP                                                      |
-| - Digite o Telefone 1 = 11912345678                                                         |
+| - Digite o nome do professor = João                                                          |
+| - Digite o Registro CBJ = 1234                                                               |
+| - Digite o CPF = 12345678910                                                                 |
+| - Digite o E-mail = joaoteste@gmail.com                                                      |
+| - Escolha a Data de Nascimento  = 19/02/1999                                                 |
+| - Digite o número do RG = 123456789                                                          |
+| - Digite o Órgão Expeditor do RG = SSP                                                       |
+| - Digite o Telefone 1 = 11912345678                                                          |
 | 8.Clique no botão "Atualizar"                                                                |
 | - Verifique se a mensagem "Professor atualizado com sucesso!" foi mostrada.                  |
 | - Verifique se a aba "Atualizar Professor" foi fechada                                       |
@@ -603,24 +603,24 @@
 |----------------------------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                                             |
 | 2.Assegure que já tenha professor cadastrado no Sistema                                      |
-| 3.Selecione a opção "Atualizar Professor" no Menu Superior                                  |
+| 3.Selecione a opção "Atualizar Professor" no Menu Superior                                   |
 | - Verifique se foi exibido a tela "Buscar Professor"                                         |
 | 4.Após abrir a aba "Buscar Aluno":                                                           |
-| - Mantenha o Registro FPIJ do Professor vazio                                                  |
-| - Digite o nome do Professor = Cleber                                                       |
+| - Mantenha o Registro FPIJ do Professor vazio                                                |
+| - Digite o nome do Professor = Cleber                                                        |
 | 5.Clique no botão "Buscar"                                                                   |
 | - Verifique se foi exibido na tela a lista de professores com o nome pesquisado              |
-| 6. Selecione o professor que deseja atualizar                                               |
+| 6. Selecione o professor que deseja atualizar                                                |
 | - Verifique se foi aberta a aba "Atualizar Professor" com os dados do professor selecionado  |
 | 7.Após abrir a aba "Atualizar Professor":                                                    |
-| - Digite o nome do professor = João                                                         |
-| - Digite o Registro CBJ = 1234                                                              |
-| - Digite o CPF = 12345678910                                                                |
-| - Digite o E-mail = joaoteste@gmail.com                                                     |
-| - Escolha a Data de Nascimento  = 19/02/1999                                                |
-| - Digite o número do RG = 123456789                                                         |
-| - Digite o Órgão Expeditor do RG = SSP                                                      |
-| - Digite o Telefone 1 = 11912345678                                                         |
+| - Digite o nome do professor = João                                                          |
+| - Digite o Registro CBJ = 1234                                                               |
+| - Digite o CPF = 12345678910                                                                 |
+| - Digite o E-mail = joaoteste@gmail.com                                                      |
+| - Escolha a Data de Nascimento  = 19/02/1999                                                 |
+| - Digite o número do RG = 123456789                                                          |
+| - Digite o Órgão Expeditor do RG = SSP                                                       |
+| - Digite o Telefone 1 = 11912345678                                                          |
 | 8.Clique no botão "Atualizar"                                                                |
 | - Verifique se a mensagem "Professor atualizado com sucesso!" foi mostrada.                  |
 | - Verifique se a aba "Atualizar Professor" foi fechada                                       |
@@ -631,24 +631,24 @@
 |----------------------------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                                             |
 | 2.Assegure que já tenha professor cadastrado no Sistema                                      |
-| 3.Selecione a opção "Atualizar Professor" no Menu Superior                                  |
+| 3.Selecione a opção "Atualizar Professor" no Menu Superior                                   |
 | - Verifique se foi exibido a tela "Buscar Professor"                                         |
 | 4.Após abrir a aba "Buscar Aluno":                                                           |
-| - Digite o Registro FPIJ do Professor = 10                                                  |
-| - Digite o nome do Professor = Calebe                                                       |
+| - Digite o Registro FPIJ do Professor = 10                                                   |
+| - Digite o nome do Professor = Calebe                                                        |
 | 5.Clique no botão "Buscar"                                                                   |
 | - Verifique se foi exibido na tela o professor pesquisado                                    |
-| 6. Selecione o professor que deseja atualizar                                               |
+| 6. Selecione o professor que deseja atualizar                                                |
 | - Verifique se foi aberta a aba "Atualizar Professor" com os dados do professor selecionado  |
 | 7.Após abrir a aba "Atualizar Professor":                                                    |
-| - Digite o nome do professor inválido= 12312@$                                              |
-| - Digite o Registro CBJ inválido = rertwer                                                  |
-| - Digite o CPF inválido = 123123243$%$%                                                     |
-| - Digite o E-mail = joaoteste@gmail.com                                                     |
-| - Escolha a Data de Nascimento  = 19/02/1999                                                |
-| - Digite o número do RG = 123456789                                                         |
-| - Digite o Órgão Expeditor do RG = SSP                                                      |
-| - Digite o Telefone 1 = 11912345678                                                         |
+| - Digite o nome do professor inválido= 12312@$                                               |
+| - Digite o Registro CBJ inválido = rertwer                                                   |
+| - Digite o CPF inválido = 123123243$%$%                                                      |
+| - Digite o E-mail = joaoteste@gmail.com                                                      |
+| - Escolha a Data de Nascimento  = 19/02/1999                                                 |
+| - Digite o número do RG = 123456789                                                          |
+| - Digite o Órgão Expeditor do RG = SSP                                                       |
+| - Digite o Telefone 1 = 11912345678                                                          |
 | 8.Clique no botão "Atualizar"                                                                |
 | - Verifique se a mensagem "Ocorreu um erro na atualização" foi mostrada.                     |
 | - Verifique se a aba "Atualizar Professor" foi fechada                                       |
@@ -659,14 +659,14 @@
 |----------------------------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                                             |
 | 2.Assegure que já tenha professor cadastrado no Sistema                                      |
-| 3.Selecione a opção "Atualizar Professor" no Menu Superior                                  |
+| 3.Selecione a opção "Atualizar Professor" no Menu Superior                                   |
 | - Verifique se foi exibido a tela "Buscar Professor"                                         |
 | 4.Após abrir a aba "Buscar Aluno":                                                           |
-| - Digite o Registro FPIJ do Professor = 10                                                  |
-| - Digite o nome do Professor = Calebe                                                       |
+| - Digite o Registro FPIJ do Professor = 10                                                   |
+| - Digite o nome do Professor = Calebe                                                        |
 | 5.Clique no botão "Buscar"                                                                   |
 | - Verifique se foi exibido na tela o professor pesquisado                                    |
-| 6. Selecione o professor que deseja atualizar                                               |
+| 6. Selecione o professor que deseja atualizar                                                |
 | - Verifique se foi aberta a aba "Atualizar Professor" com os dados do professor selecionado  |
 | 7.Após abrir a aba "Atualizar Professor":                                                    |
 | - Deixe vazio o nome do professor                                                            |
@@ -706,18 +706,18 @@
 | Roteiro Cenário 1                                                           |
 |-----------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                            |
-| 2.Selecione a opção "Cadastrar Entidade" no Menu Superior                  |
+| 2.Selecione a opção "Cadastrar Entidade" no Menu Superior                   |
 | 3.Após abrir a aba "Cadastrar Entidade":                                    |
-| - Digite o nome da Entidade = Casa Nova                                    |
-| - Digite o CNPJ = 12345678910                                              |
-| - Digite o Telefone 1 = 11912345678                                        |
-| - Digite o Telefone 2 = 11912345678                                        |
-| - Digite a rua = Rua da FEI                                                |
-| - Digite o bairro = FEI                                                    |
-| - Digite o número = 200                                                    |
-| - Digite a Cidade = São Bernardo                                           |
-| - Digite o Estado = São Paulo                                              |
-| - Digite o CEP = 01234-567                                                 |
+| - Digite o nome da Entidade = Casa Nova                                     |
+| - Digite o CNPJ = 12345678910                                               |
+| - Digite o Telefone 1 = 11912345678                                         |
+| - Digite o Telefone 2 = 11912345678                                         |
+| - Digite a rua = Rua da FEI                                                 |
+| - Digite o bairro = FEI                                                     |
+| - Digite o número = 200                                                     |
+| - Digite a Cidade = São Bernardo                                            |
+| - Digite o Estado = São Paulo                                               |
+| - Digite o CEP = 01234-567                                                  |
 | 4.Clique no botão "Cadastrar"                                               |
 | - Verifique se a mensagem "Entidade Cadastrada com sucesso!" foi mostrada.  |
 | - Verifique se a aba "Cadastrar Entidade" foi fechada                       |
@@ -727,18 +727,18 @@
 | Roteiro Cenário 2                                             |
 |---------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema              |
-| 2.Selecione a opção "Cadastrar Entidade" no Menu Superior    |
+| 2.Selecione a opção "Cadastrar Entidade" no Menu Superior     |
 | 3.Após abrir a aba "Cadastrar Entidade":                      |
-| - Digite o nome da Entidade inválido = @#$@#%%##             |
-| - Digite o CNPJ inválido = dffe$%#$                          |
-| - Digite o Telefone 1 inválido = aaddeeffgghh                |
-| - Digite o Telefone 2 = 11912345678                          |
-| - Digite a rua = Rua da FEI                                  |
-| - Digite o bairro = FEI                                      |
-| - Digite o número = 200                                      |
-| - Digite a Cidade = São Bernardo                             |
-| - Digite o Estado = São Paulo                                |
-| - Digite o CEP = 01234-567                                   |
+| - Digite o nome da Entidade inválido = @#$@#%%##              |
+| - Digite o CNPJ inválido = dffe$%#$                           |
+| - Digite o Telefone 1 inválido = aaddeeffgghh                 |
+| - Digite o Telefone 2 = 11912345678                           |
+| - Digite a rua = Rua da FEI                                   |
+| - Digite o bairro = FEI                                       |
+| - Digite o número = 200                                       |
+| - Digite a Cidade = São Bernardo                              |
+| - Digite o Estado = São Paulo                                 |
+| - Digite o CEP = 01234-567                                    |
 | 4.Clique no botão "Cadastrar"                                 |
 | - Verifique se foi mostrada uma mensagem de dados inválidos.  |
 | - Verifique se a aba "Cadastrar Entidade" foi fechada         |
@@ -748,18 +748,18 @@
 | Roteiro Cenário 3                                                     |
 |-----------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                      |
-| 2.Selecione a opção "Cadastrar Entidade" no Menu Superior            |
+| 2.Selecione a opção "Cadastrar Entidade" no Menu Superior             |
 | 3.Após abrir a aba "Cadastrar Entidade":                              |
 | - Deixe vazio o nome da Entidade                                      |
 | - Deixe vazio o CNPJ                                                  |
-| - Digite o Telefone 1 = 11912345678                                  |
-| - Digite o Telefone 2 = 11912345678                                  |
-| - Digite a rua = Rua da FEI                                          |
-| - Digite o bairro = FEI                                              |
-| - Digite o número = 200                                              |
-| - Digite a Cidade = São Bernardo                                     |
-| - Digite o Estado = São Paulo                                        |
-| - Digite o CEP = 01234-567                                           |
+| - Digite o Telefone 1 = 11912345678                                   |
+| - Digite o Telefone 2 = 11912345678                                   |
+| - Digite a rua = Rua da FEI                                           |
+| - Digite o bairro = FEI                                               |
+| - Digite o número = 200                                               |
+| - Digite a Cidade = São Bernardo                                      |
+| - Digite o Estado = São Paulo                                         |
+| - Digite o CEP = 01234-567                                            |
 | 4.Clicar no botão "Cadastrar"                                         |
 | - Verifique se foi mostrada uma mensagem de dados obrigatórios vazio  |
 | - Verifique se a aba "Cadastrar Entidade" foi fechada                 |
@@ -792,9 +792,9 @@
 |------------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                             |
 | 2.Assegure que já tenha Entidade cadastrada no Sistema                       |
-| 3.Selecione a opção "Buscar Entidade" no Menu Superior                      |
+| 3.Selecione a opção "Buscar Entidade" no Menu Superior                       |
 | 4.Após abrir a aba "Buscar Entidade":                                        |
-| - Digite o nome da Entidade já cadastrada = Casa Nova                       |
+| - Digite o nome da Entidade já cadastrada = Casa Nova                        |
 | 5.Clique no botão "Buscar"                                                   |
 | - Verifique se as informações da Entidade em questão foram exibidas na tela. |
 
@@ -803,13 +803,20 @@
 |----------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema         |
 | 2.Assegure que já tenha Entidade cadastrada no Sistema   |
-| 3.Selecione a opção "Buscar Entidade" no Menu Superior  |
+| 3.Selecione a opção "Buscar Entidade" no Menu Superior   |
 | 4.Após abrir a aba "Buscar Entidade":                    |
-| - Digite o nome de Entidade não cadastrada = Casa 2     |
+| - Digite o nome de Entidade não cadastrada = Casa 2      |
 | 5.Clique no botão "Buscar"                               |
 | - Verifique se nenhuma Entidade foi exibida na tela      |
 
 
 ## Atualizar Entidade
+
+- #### Tabela de Cenários
+
+- #### Tabela de Decisões
+
+- #### Roteiros
+
 
 
