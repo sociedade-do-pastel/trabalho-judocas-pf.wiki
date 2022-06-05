@@ -517,24 +517,24 @@
 |-------------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                              |
 | 2.Assegure que já tenha professor cadastrado no Sistema                       |
-| 3.Selecionar a opção "Buscar Professor" no Menu Superior                      |
+| 3.Selecione a opção "Buscar Professor" no Menu Superior                       |
 | 4.Após abrir a aba "Buscar Professor":                                        |
-| - Digitar o Registro FPIJ já cadastrado = 10                                  |
+| - Digite o Registro FPIJ já cadastrado = 10                                   |
 | - Digite o nome do Aluno já cadastrado = Calebe                               |
-| 5.Clicar no botão "Buscar"                                                    |
-| - Verificar se as informações do professor em questão foram exibidas na tela. |
+| 5.Clique no botão "Buscar"                                                    |
+| - Verifique se as informações do professor em questão foram exibidas na tela. |
 
 
 | Roteiro Cenário 2                                            |
 |--------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema             |
 | 2.Assegure que já tenha professor cadastrado no Sistema      |
-| 3.Selecionar a opção "Buscar Professor" no Menu Superior     |
+| 3.Selecione a opção "Buscar Professor" no Menu Superior      |
 | 4.Após abrir a aba "Buscar Professor":                       |
-| - Digitar o Registro FPIJ não cadastrado = abc               |
+| - Digite o Registro FPIJ não cadastrado = abc                |
 | - Digite o nome do Professor não cadastrado = 123456         |
-| 5.Clicar no botão "Buscar"                                   |
-| - Verificar se realmente nenhum professor é exibido na tela. |
+| 5.Clique no botão "Buscar"                                   |
+| - Verifique se realmente nenhum professor é exibido na tela. |
 
 
 
