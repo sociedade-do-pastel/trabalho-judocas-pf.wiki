@@ -7,7 +7,7 @@
 | Cenário 2 | fluxo principal  | fluxo alternativo 6.a  |
 | Cenário 3 | fluxo principal  | fluxo alternativo 6.b  |
 
-- #### Tabela de Decisão
+- #### Tabela de Decisões
 
 |                    | 1                             | 2                         | 3                                 |
 |--------------------|-------------------------------|---------------------------|-----------------------------------|
