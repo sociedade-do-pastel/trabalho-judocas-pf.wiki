@@ -9,7 +9,7 @@
 
 - #### Tabela de Decisões
 
-|                    | 1                             | 2                         | 3                                 |
+|Id Cenário          | 1                             | 2                         | 3                                 |
 |--------------------|-------------------------------|---------------------------|-----------------------------------|
 | Registro CBJ       | Vale                          | Vale                      | Vale                              |
 | Dados do Aluno     | Vale                          | Não vale                  | Vazio                             |
