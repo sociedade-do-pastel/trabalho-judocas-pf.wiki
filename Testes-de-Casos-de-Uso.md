@@ -194,7 +194,135 @@
 
 - #### Tabela de Decisões
 
+| Id Cenário         | 1                             | 2                                        | 3                    | 4                     |
+|--------------------|-------------------------------|------------------------------------------|----------------------|-----------------------|
+| Registro FPIJ      | Vale                          | Vazio                                    | Vale                 | Vale                  |
+| Nome do Aluno      | Vale                          | Vale                                     | Vale                 | Vale                  |
+| Ação de Buscar     | Sim                           | Sim                                      | Sim                  | Sim                   |
+| Pós Condição       | Aluno encontrado              | Possíveis Alunos encontrados             | Aluno encontrado     | Aluno encontrado      |
+| Aluno Selecionado  | Sim                           | Sim                                      | Sim                  | Sim                   |
+| Registro CBJ       | Vale                          | Vale                                     | Vale                 | Vale                  |
+| Dados do Aluno     | Vale                          | Vale                                     | Não vale             | Vazio                 |
+| Endereço           | Vale                          | Vale                                     | Vale                 | Vale                  |
+| Professor          | Vale                          | Vale                                     | Vale                 | Vale                  |
+| Entidade           | Vale                          | Vale                                     | Vale                 | Vale                  |
+| Cor Faixa          | Vale                          | Vale                                     | Vale                 | Vale                  |
+| Ação de Atualizar  | Sim                           | Sim                                      | Sim                  | Sim                   |
+| Pós Condição       | Aluno Atualizado              | Aluno Atualizado                         | Aluno Não Atualizado | Aluno Não Atualizado  |
+| Resultados Obtidos | Aluno Atualizado              | Aluno Atualizado                         | Aluno Atualizado     | Aluno Atualizado      |
+| Observações        | Todos dados válidos inseridos | "Não sabe o número de registro do aluno  |                      |                       |
 
 
 - #### Roteiros
+
+| Roteiro Cenário 1                                                                    |
+|--------------------------------------------------------------------------------------|
+| 1.Assegure que está na tela Principal do Sistema                                     |
+| 2.Assegure que já tenha aluno cadastrado no Sistema                                  |
+| 3.Selecione a opção "Atualizar Aluno" no Menu Superior                               |
+| - Verifique se foi exibido a tela "Buscar Aluno"                                     |
+| 4.Após abrir a aba "Buscar Aluno":                                                   |
+| - Digite o Registro FPIJ do aluno = 10                                               |
+| - Digite o nome do Aluno = Pedro                                                     |
+| 5.Clique no botão "Buscar"                                                           |
+| - Verifique se foi exibido na tela o aluno pesquisado                                |
+| 6. Selecione o aluno que deseja atualizar                                           |
+| - Verifique se foi aberta a aba "Atualizar Aluno" com os dados do aluno selecionado  |
+| 7.Após abrir a aba "Atualizar Aluno":                                                |
+| - Digite o nome do aluno = João                                                     |
+| - Digite o Registro CBJ = 1234                                                      |
+| - Digite o CPF = 12345678910                                                        |
+| - Digite o E-mail = joaoteste@gmail.com                                             |
+| - Escolha a Data de Nascimento  = 19/02/1999                                        |
+| - Digite o número do RG = 123456789                                                 |
+| - Digite o Órgão Expeditor do RG = SSP                                              |
+| - Digite o Telefone 1 = 11912345678                                                 |
+| 8.Clique no botão "Atualizar"                                                        |
+| - Verifique se a mensagem "Aluno atualizado com sucesso!" foi mostrada.              |
+| - Verifique se a aba "Atualizar Aluno" foi fechada                                   |
+| - Verifique se o aluno foi realmente atualizado.                                     |
+
+
+| Roteiro Cenário 2                                                                    |
+|--------------------------------------------------------------------------------------|
+| 1.Assegure que está na tela Principal do Sistema                                     |
+| 2.Assegure que já tenha aluno cadastrado no Sistema                                  |
+| 3.Selecione a opção "Atualizar Aluno" no Menu Superior                              |
+| - Verifique se foi exibido a tela "Buscar Aluno"                                     |
+| 4.Após abrir a aba "Buscar Aluno":                                                   |
+| - Não preencha o Registro FPIJ do aluno                                             |
+| - Digite o nome do Aluno = Pedro                                                    |
+| 5.Clique no botão "Buscar"                                                           |
+| - Verifique se foi exibido na tela os possíveis alunos encontrados.                  |
+| 6. Selecione o aluno que deseja atualizar                                           |
+| - Verifique se foi aberta a aba "Atualizar Aluno" com os dados do aluno selecionado  |
+| 7.Após abrir a aba "Atualizar Aluno":                                                |
+| - Digite o nome do aluno = João                                                     |
+| - Digite o Registro CBJ = 1234                                                      |
+| - Digite o CPF = 12345678910                                                        |
+| - Digite o E-mail = joaoteste@gmail.com                                             |
+| - Escolha a Data de Nascimento  = 19/02/1999                                        |
+| - Digite o número do RG = 123456789                                                 |
+| - Digite o Órgão Expeditor do RG = SSP                                              |
+| - Digite o Telefone 1 = 11912345678                                                 |
+| 8.Clique no botão "Atualizar"                                                        |
+| - Verifique se a mensagem "Aluno atualizado com sucesso!" foi mostrada.              |
+| - Verifique se a aba "Atualizar Aluno" foi fechada                                   |
+| - Verifique se o aluno foi realmente atualizado.                                     |
+
+
+| Roteiro Cenário 3                                                                    |
+|--------------------------------------------------------------------------------------|
+| 1.Assegure que está na tela Principal do Sistema                                     |
+| 2.Assegure que já tenha aluno cadastrado no Sistema                                  |
+| 3.Selecione a opção "Atualizar Aluno" no Menu Superior                              |
+| - Verifique se foi exibido a tela "Buscar Aluno"                                     |
+| 4.Após abrir a aba "Buscar Aluno":                                                   |
+| - Digite o Registro FPIJ do aluno = 10                                              |
+| - Digite o nome do Aluno = Pedro                                                    |
+| 5.Clique no botão "Buscar"                                                           |
+| - Verifique se foi exibido na tela o aluno pesquisado                                |
+| 6. Selecione o aluno que deseja atualizar                                           |
+| - Verifique se foi aberta a aba "Atualizar Aluno" com os dados do aluno selecionado  |
+| 7.Após abrir a aba "Atualizar Aluno":                                                |
+| - Digite o nome do aluno não válido = 50106070                                      |
+| - Digite o Registro CBJ não válido = ahahah                                         |
+| - Digite o CPF não válido = abcdefghijk                                             |
+| - Digite o E-mail = joaoteste@gmail.com                                             |
+| - Escolha a Data de Nascimento  = 19/02/1999                                        |
+| - Digite o número do RG = 123456789                                                 |
+| - Digite o Órgão Expeditor do RG = SSP                                              |
+| - Digite o Telefone 1 = 11912345678                                                 |
+| 8.Clique no botão "Atualizar"                                                        |
+| - Verifique se a mensagem "Ocorreu um erro ao atualizar o aluno" foi mostrada.       |
+| - Verifique se a aba "Atualizar Aluno" foi fechada                                   |
+| - Verifique se o aluno foi realmente não foi atualizado.                             |
+
+
+| Roteiro Cenário 4                                                                    |
+|--------------------------------------------------------------------------------------|
+| 1.Assegure que está na tela Principal do Sistema                                     |
+| 2.Assegure que já tenha aluno cadastrado no Sistema                                  |
+| 3.Selecione a opção "Atualizar Aluno" no Menu Superior                              |
+| - Verifique se foi exibido a tela "Buscar Aluno"                                     |
+| 4.Após abrir a aba "Buscar Aluno":                                                   |
+| - Digite o Registro FPIJ do aluno = 10                                              |
+| - Digite o nome do Aluno = Pedro                                                    |
+| 5.Clique no botão "Buscar"                                                           |
+| - Verifique se foi exibido na tela o aluno pesquisado                                |
+| 6. Selecione o aluno que deseja atualizar                                           |
+| - Verifique se foi aberta a aba "Atualizar Aluno" com os dados do aluno selecionado  |
+| 7.Após abrir a aba "Atualizar Aluno":                                                |
+| - Deixe o nome do aluno vazio                                                       |
+| - Deixe o Registro CBJ vazio                                                        |
+| - Deixe o CPF vazio                                                                 |
+| - Digite o E-mail = joaoteste@gmail.com                                             |
+| - Escolha a Data de Nascimento  = 19/02/1999                                        |
+| - Digite o número do RG = 123456789                                                 |
+| - Digite o Órgão Expeditor do RG = SSP                                              |
+| - Digite o Telefone 1 = 11912345678                                                 |
+| 8.Clique no botão "Atualizar"                                                        |
+| - Verifique se a mensagem "Ocorreu um erro ao atualizar o aluno" foi mostrada.       |
+| - Verifique se a aba "Atualizar Aluno" foi fechada                                   |
+| - Verifique se o aluno foi realmente não foi atualizado.                             |
 
