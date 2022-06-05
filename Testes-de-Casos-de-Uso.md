@@ -706,64 +706,64 @@
 | Roteiro Cenário 1                                                           |
 |-----------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                            |
-| 2.Selecionar a opção "Cadastrar Entidade" no Menu Superior                  |
+| 2.Selecione a opção "Cadastrar Entidade" no Menu Superior                  |
 | 3.Após abrir a aba "Cadastrar Entidade":                                    |
-| - Digitar o nome da Entidade = Casa Nova                                    |
-| - Digitar o CNPJ = 12345678910                                              |
-| - Digitar o Telefone 1 = 11912345678                                        |
-| - Digitar o Telefone 2 = 11912345678                                        |
-| - Digitar a rua = Rua da FEI                                                |
-| - Digitar o bairro = FEI                                                    |
-| - Digitar o número = 200                                                    |
-| - Digitar a Cidade = São Bernardo                                           |
-| - Digitar o Estado = São Paulo                                              |
-| - Digitar o CEP = 01234-567                                                 |
-| 4.Clicar no botão "Cadastrar"                                               |
-| - Verificar se a mensagem "Entidade Cadastrada com sucesso!" foi mostrada.  |
-| - Verificar se a aba "Cadastrar Entidade" foi fechada                       |
-| - Verificar se a Entidade foi cadastrada com sucesso.                       |
+| - Digite o nome da Entidade = Casa Nova                                    |
+| - Digite o CNPJ = 12345678910                                              |
+| - Digite o Telefone 1 = 11912345678                                        |
+| - Digite o Telefone 2 = 11912345678                                        |
+| - Digite a rua = Rua da FEI                                                |
+| - Digite o bairro = FEI                                                    |
+| - Digite o número = 200                                                    |
+| - Digite a Cidade = São Bernardo                                           |
+| - Digite o Estado = São Paulo                                              |
+| - Digite o CEP = 01234-567                                                 |
+| 4.Clique no botão "Cadastrar"                                               |
+| - Verifique se a mensagem "Entidade Cadastrada com sucesso!" foi mostrada.  |
+| - Verifique se a aba "Cadastrar Entidade" foi fechada                       |
+| - Verifique se a Entidade foi cadastrada com sucesso.                       |
 
 
 | Roteiro Cenário 2                                             |
 |---------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema              |
-| 2.Selecionar a opção "Cadastrar Entidade" no Menu Superior    |
+| 2.Selecione a opção "Cadastrar Entidade" no Menu Superior    |
 | 3.Após abrir a aba "Cadastrar Entidade":                      |
-| - Digitar o nome da Entidade inválido = @#$@#%%##             |
-| - Digitar o CNPJ inválido = dffe$%#$                          |
-| - Digitar o Telefone 1 inválido = aaddeeffgghh                |
-| - Digitar o Telefone 2 = 11912345678                          |
-| - Digitar a rua = Rua da FEI                                  |
-| - Digitar o bairro = FEI                                      |
-| - Digitar o número = 200                                      |
-| - Digitar a Cidade = São Bernardo                             |
-| - Digitar o Estado = São Paulo                                |
-| - Digitar o CEP = 01234-567                                   |
-| 4.Clicar no botão "Cadastrar"                                 |
-| - Verificar se foi mostrada uma mensagem de dados inválidos.  |
-| - Verificar se a aba "Cadastrar Entidade" foi fechada         |
-| - Verificar se a Entidade não foi cadastrada                  |
+| - Digite o nome da Entidade inválido = @#$@#%%##             |
+| - Digite o CNPJ inválido = dffe$%#$                          |
+| - Digite o Telefone 1 inválido = aaddeeffgghh                |
+| - Digite o Telefone 2 = 11912345678                          |
+| - Digite a rua = Rua da FEI                                  |
+| - Digite o bairro = FEI                                      |
+| - Digite o número = 200                                      |
+| - Digite a Cidade = São Bernardo                             |
+| - Digite o Estado = São Paulo                                |
+| - Digite o CEP = 01234-567                                   |
+| 4.Clique no botão "Cadastrar"                                 |
+| - Verifique se foi mostrada uma mensagem de dados inválidos.  |
+| - Verifique se a aba "Cadastrar Entidade" foi fechada         |
+| - Verifique se a Entidade não foi cadastrada                  |
 
 
 | Roteiro Cenário 3                                                     |
 |-----------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                      |
-| 2.Selecionar a opção "Cadastrar Entidade" no Menu Superior            |
+| 2.Selecione a opção "Cadastrar Entidade" no Menu Superior            |
 | 3.Após abrir a aba "Cadastrar Entidade":                              |
-| - Deixa vazio o nome da Entidade                                      |
-| - Deixa vazio o CNPJ                                                  |
-| - Digitar o Telefone 1 = 11912345678                                  |
-| - Digitar o Telefone 2 = 11912345678                                  |
-| - Digitar a rua = Rua da FEI                                          |
-| - Digitar o bairro = FEI                                              |
-| - Digitar o número = 200                                              |
-| - Digitar a Cidade = São Bernardo                                     |
-| - Digitar o Estado = São Paulo                                        |
-| - Digitar o CEP = 01234-567                                           |
+| - Deixe vazio o nome da Entidade                                      |
+| - Deixe vazio o CNPJ                                                  |
+| - Digite o Telefone 1 = 11912345678                                  |
+| - Digite o Telefone 2 = 11912345678                                  |
+| - Digite a rua = Rua da FEI                                          |
+| - Digite o bairro = FEI                                              |
+| - Digite o número = 200                                              |
+| - Digite a Cidade = São Bernardo                                     |
+| - Digite o Estado = São Paulo                                        |
+| - Digite o CEP = 01234-567                                           |
 | 4.Clicar no botão "Cadastrar"                                         |
-| - Verificar se foi mostrada uma mensagem de dados obrigatórios vazio  |
-| - Verificar se a aba "Cadastrar Entidade" foi fechada                 |
-| - Verificar se a Entidade não foi cadastrada                          |
+| - Verifique se foi mostrada uma mensagem de dados obrigatórios vazio  |
+| - Verifique se a aba "Cadastrar Entidade" foi fechada                 |
+| - Verifique se a Entidade não foi cadastrada                          |
 
 
 ## Buscar Entidade
@@ -792,22 +792,22 @@
 |------------------------------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema                             |
 | 2.Assegure que já tenha Entidade cadastrada no Sistema                       |
-| 3.Selecionar a opção "Buscar Entidade" no Menu Superior                      |
+| 3.Selecione a opção "Buscar Entidade" no Menu Superior                      |
 | 4.Após abrir a aba "Buscar Entidade":                                        |
-| - Digitar o nome da Entidade já cadastrada = Casa Nova                       |
-| 5.Clicar no botão "Buscar"                                                   |
-| - Verificar se as informações da Entidade em questão foram exibidas na tela. |
+| - Digite o nome da Entidade já cadastrada = Casa Nova                       |
+| 5.Clique no botão "Buscar"                                                   |
+| - Verifique se as informações da Entidade em questão foram exibidas na tela. |
 
 
 | Roteiro Cenário 2                                        |
 |----------------------------------------------------------|
 | 1.Assegure que está na tela Principal do Sistema         |
 | 2.Assegure que já tenha Entidade cadastrada no Sistema   |
-| 3.Selecionar a opção "Buscar Entidade" no Menu Superior  |
+| 3.Selecione a opção "Buscar Entidade" no Menu Superior  |
 | 4.Após abrir a aba "Buscar Entidade":                    |
-| - Digitar o nome de Entidade não cadastrada = Casa 2     |
-| 5.Clicar no botão "Buscar"                               |
-| - Verificar se nenhuma Entidade foi exibida na tela      |
+| - Digite o nome de Entidade não cadastrada = Casa 2     |
+| 5.Clique no botão "Buscar"                               |
+| - Verifique se nenhuma Entidade foi exibida na tela      |
 
 
 ## Atualizar Entidade
