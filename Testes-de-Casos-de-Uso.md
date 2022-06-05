@@ -326,3 +326,216 @@
 | - Verifique se a aba "Atualizar Aluno" foi fechada                                   |
 | - Verifique se o aluno foi realmente não foi atualizado.                             |
 
+## Adicionar Professor
+
+- #### Tabela de Cenários
+
+| Cenário 1 | fluxo principal  |                        |
+|-----------|------------------|------------------------|
+| Cenário 2 | fluxo principal  | fluxo alternativo 4.a  |
+| Cenário 3 | fluxo principal  | fluxo alternativo 7.a  |
+| Cenário 4 | fluxo principal  | fluxo alternativo 7.b  |
+
+
+- #### Tabela de Decisões
+
+| Id Cenário          | 1                                  | 2                                 | 3                                  | 4                                   |
+|---------------------|------------------------------------|-----------------------------------|------------------------------------|-------------------------------------|
+| Registro como Aluno | Não                                | Sim                               | Não                                | Não                                 |
+| Registro FPIJ       | N/A                                | Não Vale                          | N/A                                | N/A                                 |
+| Nome do Professor   | N/A                                | Não Vale                          | N/A                                | N/A                                 |
+| Ação de Buscar      | N/A                                | Sim                               | N/A                                | N/A                                 |
+| Pós Condição        | Vai direto para a tela de cadastro | Professor não Encontrado          | Vai direto para a tela de cadastro | Vai direto para a tela de cadastro  |
+| Registro CBJ        | Vale                               | N/A                               | Vale                               | Vale                                |
+| Dados do Professor  | Vale                               | N/A                               | Não vale                           | Vazio                               |
+| Endereço            | Vale                               | N/A                               | Vale                               | Vazio                               |
+| Entidade            | Vale                               | N/A                               | Vale                               | Vale                                |
+| Cor Faixa           | Vale                               | N/A                               | Vale                               | Vale                                |
+| Ação de Cadastrar   | Cadastrar                          | N/A                               | Cadastrar                          | Cadastrar                           |
+| Pós Condição        | Professor Cadastrado               | Professor Não Cadastrado          | Professor Não Cadastrado           | Professor Não Cadastrado            |
+| Resultados Obtidos  | Professor Cadastrado               | Professor Não Cadastrado          | Professor Cadastrado               | Professor Cadastrado                |
+| Observações         | Dados Válidos inseridos            | Professor não encontrado na busca | Dados inválidos inseridos          | Dados obrigatórios não fornecidos   |
+
+
+- #### Roteiros
+
+| Roteiro Cenário 1                                                              |
+|--------------------------------------------------------------------------------|
+| 1.Assegure que está na tela Principal do Sistema                               |
+| 2.Selecione a opção "Cadastrar Professor" no Menu Superior                    |
+| 3.Após abrir a tela de confirmação "O professor já tem cadastro como Aluno?":  |
+| - Selecione a opção "Não"                                                     |
+| - Verifique se a tela de confirmação foi fechada                               |
+| - Verifique se a aba "Cadastrar Professor" foi aberta                          |
+| 4. Após abrir a aba "Cadastrar Professor"                                      |
+| - Digite o nome do professor = João                                           |
+| - Digite o Registro CBJ = 1234                                                |
+| - Digite o CPF = 12345678910                                                  |
+| - Digite o E-mail = joaoteste@gmail.com                                       |
+| - Escolha a Data de Nascimento  = 19/02/1999                                  |
+| - Digite o número do RG = 123456789                                           |
+| - Digite o Órgão Expeditor do RG = SSP                                        |
+| - Digite o Telefone 1 = 11912345678                                           |
+| - Digite o Telefone 2 = 11912345678                                           |
+| - Digite a rua = Rua da FEI                                                   |
+| - Digite o bairro = FEI                                                       |
+| - Digite o número = 200                                                       |
+| - Digite a Cidade = São Bernardo                                              |
+| - Digite o Estado = São Paulo                                                 |
+| - Digite o CEP = 01234-567                                                    |
+| - Selecione a Entidade = Universidade                                         |
+| 4.Selecione a aba "Faixas".                                                   |
+| 5.Após mostrada a aba "Faixas":                                                |
+| - Selecione a cor = Preta                                                     |
+| - Selecione a Data de Entrega = 10/10/2000                                    |
+| - Clique no botão "Adicionar"                                                  |
+| - Verifique se a faixa foi adicionada.                                         |
+| 6. Selecione a aba "observações"                                              |
+| - Digite as observações = Professor com experiência                           |
+| 7.Clique no botão "Cadastrar"                                                  |
+| - Verifique se a mensagem "Professor Cadastrado com sucesso!" foi mostrada.    |
+| - Verifique se a aba "Cadastrar Professor" foi fechada                         |
+| - Verifique se o professor foi cadastrado com sucesso.                         |
+| - Verifique se o sistema informa o número de filiado do professor              |
+
+
+| Roteiro Cenário 2                                                               |
+|---------------------------------------------------------------------------------|
+| 1.Assegure que está na tela Principal do Sistema                                |
+| 2.Selecione a opção "Cadastrar Professor" no Menu Superior                     |
+| 3.Após abrir a tela de confirmação "O professor já tem cadastro como Aluno?":   |
+| - Selecione a opção "Sim"                                                      |
+| 4.Após abrir a tela "Buscar professor":                                         |
+| - Digite o Registro FPIJ = 123                                                 |
+| - Digite o nome  = João                                                        |
+| - Verifique se não foi exibido nenhum professor na tela, pois não o encontrou.  |
+| 5.Feche a tela "Busca professor"                                               |
+
+
+| Roteiro Cenário 3                                                                   |
+|-------------------------------------------------------------------------------------|
+| 1.Assegure que está na tela Principal do Sistema                                    |
+| 2.Selecione a opção "Cadastrar Professor" no Menu Superior                         |
+| 3.Após abrir a tela de confirmação "O professor já tem cadastro como Aluno?":       |
+| - Selecione a opção "Não"                                                          |
+| - Verifique se a tela de confirmação foi fechada                                    |
+| - Verifique se a aba "Cadastrar Professor" foi aberta                               |
+| 4. Após abrir a aba "Cadastrar Professor"                                           |
+| - Digite o nome do professor inválido = 6564666                                    |
+| - Digite o Registro CBJ inválido = testando                                        |
+| - Digite o CPF inválido = loremipson                                               |
+| - Digite o E-mail = joaoteste@gmail.com                                            |
+| - Escolha a Data de Nascimento  = 19/02/1999                                       |
+| - Digite o número do RG = 123456789                                                |
+| - Digite o Órgão Expeditor do RG = SSP                                             |
+| - Digite o Telefone 1 = 11912345678                                                |
+| - Digite o Telefone 2 = 11912345678                                                |
+| - Digite a rua = Rua da FEI                                                        |
+| - Digite o bairro = FEI                                                            |
+| - Digite o número = 200                                                            |
+| - Digite a Cidade = São Bernardo                                                   |
+| - Digite o Estado = São Paulo                                                      |
+| - Digite o CEP = 01234-567                                                         |
+| - Selecione a Entidade = Universidade                                              |
+| 4.Selecione a aba "Faixas".                                                        |
+| 5.Após mostrada a aba "Faixas":                                                     |
+| - Selecione a cor = Preta                                                          |
+| - Selecione a Data de Entrega = 10/10/2000                                         |
+| - Clique no botão "Adicionar"                                                       |
+| - Verifique se a faixa foi adicionada.                                              |
+| 6. Selecione a aba "observações"                                                   |
+| - Digite as observações = Professor com experiência                                |
+| 7.Clique no botão "Cadastrar"                                                       |
+| - Verifique se a mensagem "Ocorreu um erro no cadastro do professor" foi mostrada.  |
+| - Verifique se a aba "Cadastrar Professor" foi fechada                              |
+| - Verifique se o professor realmente não foi cadastrado                             |
+
+
+| Roteiro Cenário 4                                                                   |
+|-------------------------------------------------------------------------------------|
+| 1.Assegure que está na tela Principal do Sistema                                    |
+| 2.Selecione a opção "Cadastrar Professor" no Menu Superior                         |
+| 3.Após abrir a tela de confirmação "O professor já tem cadastro como Aluno?":       |
+| - Selecione a opção "Não"                                                          |
+| - Verifique se a tela de confirmação foi fechada                                    |
+| - Verifique se a aba "Cadastrar Professor" foi aberta                               |
+| 4. Após abrir a aba "Cadastrar Professor"                                           |
+| - Digite o nome do professor vazio = 6564666                                       |
+| - Digite o Registro CBJ vazio = testando                                           |
+| - Digite o CPF vazio = loremipson                                                  |
+| - Digite o E-mail = joaoteste@gmail.com                                            |
+| - Escolha a Data de Nascimento  = 19/02/1999                                       |
+| - Digite o número do RG = 123456789                                                |
+| - Digite o Órgão Expeditor do RG = SSP                                             |
+| - Digite o Telefone 1 = 11912345678                                                |
+| - Digite o Telefone 2 = 11912345678                                                |
+| - Digite a rua = Rua da FEI                                                        |
+| - Digite o bairro = FEI                                                            |
+| - Digite o número = 200                                                            |
+| - Digite a Cidade = São Bernardo                                                   |
+| - Digite o Estado = São Paulo                                                      |
+| - Digite o CEP = 01234-567                                                         |
+| - Selecione a Entidade = Universidade                                              |
+| 4.Selecione a aba "Faixas".                                                        |
+| 5.Após mostrada a aba "Faixas":                                                     |
+| - Selecione a cor = Preta                                                          |
+| - Selecione a Data de Entrega = 10/10/2000                                         |
+| - Clique no botão "Adicionar"                                                       |
+| - Verifice se a faixa foi adicionada.                                              |
+| 6. Selecione a aba "observações"                                                   |
+| - Digite as observações = Professor com experiência                                |
+| 7.Clique no botão "Cadastrar"                                                       |
+| - Verifique se a mensagem "Ocorreu um erro no cadastro do professor" foi mostrada.  |
+| - Verifique se a aba "Cadastrar Professor" foi fechada                              |
+| - Verifique se o professor realmente não foi cadastrado                             |
+
+## Buscar Professor
+
+- #### Tabela de Cenários
+
+| Cenário 1 | fluxo principal  |                       |
+|-----------|------------------|-----------------------|
+| Cenário 2 | fluxo principal  | fluxo alternativo 4.a |
+
+
+- #### Tabela de Decisões
+
+| Id Cenário         | 1                       | 2                          |
+|--------------------|-------------------------|----------------------------|
+| Registro FPIJ      | Vale                    | Não Vale                   |
+| Nome               | Vale                    | Vazio                      |
+| Tecla              | Buscar                  | Buscar                     |
+| Ação de Buscar     | Sim                     | Sim                        |
+| Pós Condição       | Professor encontrado    | Professor não encontrado   |
+| Resultados Obtidos | Professor encontrado    | Professor não encontrado   |
+| Observações        | Dados válidos inseridos | Registro inválido inserido |
+
+
+- #### Roteiros
+
+| Roteiro Cenário 1                                                             |
+|-------------------------------------------------------------------------------|
+| 1.Assegure que está na tela Principal do Sistema                              |
+| 2.Assegure que já tenha professor cadastrado no Sistema                       |
+| 3.Selecionar a opção "Buscar Professor" no Menu Superior                      |
+| 4.Após abrir a aba "Buscar Professor":                                        |
+| - Digitar o Registro FPIJ já cadastrado = 10                                  |
+| - Digite o nome do Aluno já cadastrado = Calebe                               |
+| 5.Clicar no botão "Buscar"                                                    |
+| - Verificar se as informações do professor em questão foram exibidas na tela. |
+
+
+| Roteiro Cenário 2                                            |
+|--------------------------------------------------------------|
+| 1.Assegure que está na tela Principal do Sistema             |
+| 2.Assegure que já tenha professor cadastrado no Sistema      |
+| 3.Selecionar a opção "Buscar Professor" no Menu Superior     |
+| 4.Após abrir a aba "Buscar Professor":                       |
+| - Digitar o Registro FPIJ não cadastrado = abc               |
+| - Digite o nome do Professor não cadastrado = 123456         |
+| 5.Clicar no botão "Buscar"                                   |
+| - Verificar se realmente nenhum professor é exibido na tela. |
+
+
+
+## Atualizar Professor
