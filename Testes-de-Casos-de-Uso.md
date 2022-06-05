@@ -669,16 +669,30 @@
 | 6. Selecione o professor que deseja atualizar                                               |
 | - Verifique se foi aberta a aba "Atualizar Professor" com os dados do professor selecionado  |
 | 7.Após abrir a aba "Atualizar Professor":                                                    |
-| - Deixe vazio o nome do professor                                                           |
-| - Deixe vazio o Registro CBJ                                                                |
-| - Deixe vazio o CPF                                                                         |
-| - Digite o E-mail = joaoteste@gmail.com                                                     |
-| - Escolha a Data de Nascimento  = 19/02/1999                                                |
-| - Digite o número do RG = 123456789                                                         |
-| - Digite o Órgão Expeditor do RG = SSP                                                      |
-| - Digite o Telefone 1 = 11912345678                                                         |
+| - Deixe vazio o nome do professor                                                            |
+| - Deixe vazio o Registro CBJ                                                                 |
+| - Deixe vazio o CPF                                                                          |
+| - Digite o E-mail = joaoteste@gmail.com                                                      |
+| - Escolha a Data de Nascimento  = 19/02/1999                                                 |
+| - Digite o número do RG = 123456789                                                          |
+| - Digite o Órgão Expeditor do RG = SSP                                                       |
+| - Digite o Telefone 1 = 11912345678                                                          |
 | 8.Clique no botão "Atualizar"                                                                |
 | - Verifique se a mensagem "Ocorreu um erro na atualização" foi mostrada.                     |
 | - Verifique se a aba "Atualizar Professor" foi fechada                                       |
+
+## Adicionar Entidade
+
+- #### Tabela de Cenários
+
+- #### Tabela de Decisões
+
+- #### Roteiros
+
+
+
+## Buscar Entidade
+
+## Atualizar Entidade
 
 
