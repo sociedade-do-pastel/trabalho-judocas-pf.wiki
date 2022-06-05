@@ -539,3 +539,146 @@
 
 
 ## Atualizar Professor
+
+- #### Tabela de Cenários
+
+| Cenário 1 | fluxo principal  |                        |
+|-----------|------------------|------------------------|
+| Cenário 2 | fluxo principal  | fluxo alternativo 3.a  |
+| Cenário 3 | fluxo principal  | fluxo alternativo 6.a  |
+| Cenário 4 | fluxo principal  | fluxo alternativo 6.b  |
+
+
+- #### Tabela de Decisões
+
+| Id Cenário            | 1                       | 2                                           | 3                         | 4                                 |
+|-----------------------|-------------------------|---------------------------------------------|---------------------------|-----------------------------------|
+| Registro FPIJ         | Vale                    | Vazio                                       | Vale                      | Vale                              |
+| Nome do Professor     | Vazio                   | Vale                                        | Vale                      | Vale                              |
+| Ação de Buscar        | Sim                     | Sim                                         | Sim                       | Sim                               |
+| Pós Condição          | Professor encontrado    | Lista de possíveis professores              | Professor encontrado      | Professor encontrado              |
+| Professor Selecionado | Sim                     | Sim                                         | Sim                       | Sim                               |
+| Registro CBJ          | Vale                    | Vale                                        | Não vale                  | Vazio                             |
+| Dados do Professor    | Vale                    | Vale                                        | Não vale                  | Vazio                             |
+| Endereço              | Vale                    | Vale                                        | Vale                      | Vale                              |
+| Entidade              | Vale                    | Vale                                        | Vale                      | Vale                              |
+| Cor Faixa             | Vale                    | Vale                                        | Vale                      | Vale                              |
+| Tecla                 | Atualizar               | Atualizar                                   | Atualizar                 | Atualizar                         |
+| Pós Condição          | Professor Atualizado    | Professor Atualizado                        | Professor não atualizado  | Professor não atualizado          |
+| Resultados Obtidos    | Professor Atualizado    | Professor Atualizado                        | Professor atualizado      | Professor atualizado              |
+| Observações           | Dados válidos inseridos | Professor encontrado pelo nome e atualizado | Dados inválidos inseridos | Dados obrigatórios não fornecidos |
+
+
+- #### Roteiros
+
+| Roteiro Cenário 1                                                                            |
+|----------------------------------------------------------------------------------------------|
+| 1.Assegure que está na tela Principal do Sistema                                             |
+| 2.Assegure que já tenha professor cadastrado no Sistema                                      |
+| 3.Selecionar a opção "Atualizar Professor" no Menu Superior                                  |
+| - Verificar se foi exibido a tela "Buscar Professor"                                         |
+| 4.Após abrir a aba "Buscar Aluno":                                                           |
+| - Digitar o Registro FPIJ do Professor = 10                                                  |
+| - Digitar o nome do Professor = Calebe                                                       |
+| 5.Clicar no botão "Buscar"                                                                   |
+| - Verificar se foi exibido na tela o professor pesquisado                                    |
+| 6. Selecionar o professor que deseja atualizar                                               |
+| - Verificar se foi aberta a aba "Atualizar Professor" com os dados do professor selecionado  |
+| 7.Após abrir a aba "Atualizar Professor":                                                    |
+| - Digitar o nome do professor = João                                                         |
+| - Digitar o Registro CBJ = 1234                                                              |
+| - Digitar o CPF = 12345678910                                                                |
+| - Digitar o E-mail = joaoteste@gmail.com                                                     |
+| - Escolher a Data de Nascimento  = 19/02/1999                                                |
+| - Digitar o número do RG = 123456789                                                         |
+| - Digitar o Órgão Expeditor do RG = SSP                                                      |
+| - Digitar o Telefone 1 = 11912345678                                                         |
+| 8.Clicar no botão "Atualizar"                                                                |
+| - Verificar se a mensagem "Professor atualizado com sucesso!" foi mostrada.                  |
+| - Verificar se a aba "Atualizar Professor" foi fechada                                       |
+| - Verificar se o professor foi realmente atualizado.                                         |
+
+
+| Roteiro Cenário 2                                                                            |
+|----------------------------------------------------------------------------------------------|
+| 1.Assegure que está na tela Principal do Sistema                                             |
+| 2.Assegure que já tenha professor cadastrado no Sistema                                      |
+| 3.Selecionar a opção "Atualizar Professor" no Menu Superior                                  |
+| - Verificar se foi exibido a tela "Buscar Professor"                                         |
+| 4.Após abrir a aba "Buscar Aluno":                                                           |
+| - Manter o Registro FPIJ do Professor vazio                                                  |
+| - Digitar o nome do Professor = Cleber                                                       |
+| 5.Clicar no botão "Buscar"                                                                   |
+| - Verificar se foi exibido na tela a lista de professores com o nome pesquisado              |
+| 6. Selecionar o professor que deseja atualizar                                               |
+| - Verificar se foi aberta a aba "Atualizar Professor" com os dados do professor selecionado  |
+| 7.Após abrir a aba "Atualizar Professor":                                                    |
+| - Digitar o nome do professor = João                                                         |
+| - Digitar o Registro CBJ = 1234                                                              |
+| - Digitar o CPF = 12345678910                                                                |
+| - Digitar o E-mail = joaoteste@gmail.com                                                     |
+| - Escolher a Data de Nascimento  = 19/02/1999                                                |
+| - Digitar o número do RG = 123456789                                                         |
+| - Digitar o Órgão Expeditor do RG = SSP                                                      |
+| - Digitar o Telefone 1 = 11912345678                                                         |
+| 8.Clicar no botão "Atualizar"                                                                |
+| - Verificar se a mensagem "Professor atualizado com sucesso!" foi mostrada.                  |
+| - Verificar se a aba "Atualizar Professor" foi fechada                                       |
+| - Verificar se o professor foi realmente atualizado.                                         |
+
+
+| Roteiro Cenário 3                                                                            |
+|----------------------------------------------------------------------------------------------|
+| 1.Assegure que está na tela Principal do Sistema                                             |
+| 2.Assegure que já tenha professor cadastrado no Sistema                                      |
+| 3.Selecionar a opção "Atualizar Professor" no Menu Superior                                  |
+| - Verificar se foi exibido a tela "Buscar Professor"                                         |
+| 4.Após abrir a aba "Buscar Aluno":                                                           |
+| - Digitar o Registro FPIJ do Professor = 10                                                  |
+| - Digitar o nome do Professor = Calebe                                                       |
+| 5.Clicar no botão "Buscar"                                                                   |
+| - Verificar se foi exibido na tela o professor pesquisado                                    |
+| 6. Selecionar o professor que deseja atualizar                                               |
+| - Verificar se foi aberta a aba "Atualizar Professor" com os dados do professor selecionado  |
+| 7.Após abrir a aba "Atualizar Professor":                                                    |
+| - Digitar o nome do professor inválido= 12312@$                                              |
+| - Digitar o Registro CBJ inválido = rertwer                                                  |
+| - Digitar o CPF inválido = 123123243$%$%                                                     |
+| - Digitar o E-mail = joaoteste@gmail.com                                                     |
+| - Escolher a Data de Nascimento  = 19/02/1999                                                |
+| - Digitar o número do RG = 123456789                                                         |
+| - Digitar o Órgão Expeditor do RG = SSP                                                      |
+| - Digitar o Telefone 1 = 11912345678                                                         |
+| 8.Clicar no botão "Atualizar"                                                                |
+| - Verificar se a mensagem "Ocorreu um erro na atualização" foi mostrada.                     |
+| - Verificar se a aba "Atualizar Professor" foi fechada                                       |
+| - Verificar se o professor foi realmente não foi atualizado.                                 |
+
+
+| Roteiro Cenário 4                                                                            |
+|----------------------------------------------------------------------------------------------|
+| 1.Assegure que está na tela Principal do Sistema                                             |
+| 2.Assegure que já tenha professor cadastrado no Sistema                                      |
+| 3.Selecionar a opção "Atualizar Professor" no Menu Superior                                  |
+| - Verificar se foi exibido a tela "Buscar Professor"                                         |
+| 4.Após abrir a aba "Buscar Aluno":                                                           |
+| - Digitar o Registro FPIJ do Professor = 10                                                  |
+| - Digitar o nome do Professor = Calebe                                                       |
+| 5.Clicar no botão "Buscar"                                                                   |
+| - Verificar se foi exibido na tela o professor pesquisado                                    |
+| 6. Selecionar o professor que deseja atualizar                                               |
+| - Verificar se foi aberta a aba "Atualizar Professor" com os dados do professor selecionado  |
+| 7.Após abrir a aba "Atualizar Professor":                                                    |
+| - Deixar vazio o nome do professor                                                           |
+| - Deixar vazio o Registro CBJ                                                                |
+| - Deixar vazio o CPF                                                                         |
+| - Digitar o E-mail = joaoteste@gmail.com                                                     |
+| - Escolher a Data de Nascimento  = 19/02/1999                                                |
+| - Digitar o número do RG = 123456789                                                         |
+| - Digitar o Órgão Expeditor do RG = SSP                                                      |
+| - Digitar o Telefone 1 = 11912345678                                                         |
+| 8.Clicar no botão "Atualizar"                                                                |
+| - Verificar se a mensagem "Ocorreu um erro na atualização" foi mostrada.                     |
+| - Verificar se a aba "Atualizar Professor" foi fechada                                       |
+
+
