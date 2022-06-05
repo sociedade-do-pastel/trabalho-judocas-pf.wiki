@@ -814,9 +814,107 @@
 
 - #### Tabela de Cenários
 
+| Cenário 1 | fluxo principal  |                        |
+|-----------|------------------|------------------------|
+| Cenário 2 | fluxo principal  | fluxo alternativo 3.a  |
+| Cenário 3 | fluxo principal  | fluxo alternativo 6.a  |
+| Cenário 4 | fluxo principal  | fluxo alternativo 6.b  |
+
 - #### Tabela de Decisões
 
+| Id Cenário           | 1                            | 2                                | 3                            | 4                                |
+|----------------------|------------------------------|----------------------------------|------------------------------|----------------------------------|
+| Nome da Entidade     | Vale                         | Não vale                         | Vale                         | Vale                             |
+| Ação de Buscar       | Sim                          | Sim                              | Sim                          | Sim                              |
+| Pós Condição         | Lista de possíveis Entidades | Entidade não Encontrada          | Lista de possíveis Entidades | Lista de possíveis Entidades     |
+| Entidade Selecionada | Sim                          | N/A                              | Sim                          | Sim                              |
+| Dados da Entidade    | Vale                         | N/A                              | Não Vale                     | Vazio                            |
+| Endereço da Entidade | Vale                         | N/A                              | Vale                         | Vale                             |
+| Ação de Atualizar    | Sim                          | N/A                              | Sim                          | Sim                              |
+| Pós Condição         | Entidade Atualizada          | Entidade Não Atualizada          | Entidade Não Atualizada      | Entidade Não Atualizada          |
+| Resultados Obtidos   | Entidade Atualizada          | Entidade Não Atualizada          | Entidade Atualizada          | Entidade Atualizada              |
+| Observações          | Dados válidos inseridos      | Nome da Entidade digitado errado | Dados inválidos inseridos    | Dados obrigatórios não inseridos |
+
+
 - #### Roteiros
+
+| Roteiro Cenário 1                                                                          |
+|--------------------------------------------------------------------------------------------|
+| 1.Assegure que está na tela Principal do Sistema                                           |
+| 2.Assegure que já tenha Entidade cadastrada no Sistema                                     |
+| 3.Selecione a opção "Atualizar Entidade" no Menu Superior                                 |
+| - Verifique se foi exibido a tela "Busca de Entidade"                                      |
+| 4.Após abrir a aba "Busca de Entidade":                                                    |
+| - Digite o nome da Entidade = Casa Nova                                                   |
+| 5.Clique no botão "Buscar"                                                                 |
+| - Verifique se foi exibido na tela a Entidade pesquisada                                   |
+| 6. Selecione a Entidade que deseja atualizar                                              |
+| - Verifique se foi aberta a aba "Atualizar Entidade" com os dados da Entidade selecionada  |
+| 7.Após abrir a aba "Atualizar Entidade":                                                   |
+| - Digite o nome da Entidade = Casa Nova 2                                                 |
+| - Digite o CNPJ = 12345678910                                                             |
+| - Digite o Telefone 1 = 11912345678                                                       |
+| 8.Clique no botão "Atualizar"                                                              |
+| - Verifique se a mensagem "Entidade atualizada com sucesso!" foi mostrada.                 |
+| - Verifique se a aba "Atualizar Entidade" foi fechada                                      |
+| - Verifique se a Entidade foi realmente atualizada                                         |
+
+
+| Roteiro Cenário 2                                                                |
+|----------------------------------------------------------------------------------|
+| 1.Assegure que está na tela Principal do Sistema                                 |
+| 2.Assegure que já tenha Entidade cadastrada no Sistema                           |
+| 3.Selecione a opção "Atualizar Entidade" no Menu Superior                       |
+| - Verifique se foi exibido a tela "Busca de Entidade"                            |
+| 4.Após abrir a aba "Busca de Entidade":                                          |
+| - Digite o nome da Entidade inválido = 123141                                   |
+| 5.Clique no botão "Buscar"                                                       |
+| - Verifique se não foi exibida nenhum Entidade, pois o nome digitado é inválido  |
+| 6.Feche a tela "Busca de Entidade"                                              |
+
+| Roteiro Cenário 3                                                                          |
+|--------------------------------------------------------------------------------------------|
+| 1.Assegure que está na tela Principal do Sistema                                           |
+| 2.Assegure que já tenha Entidade cadastrada no Sistema                                     |
+| 3.Selecione a opção "Atualizar Entidade" no Menu Superior                                 |
+| - Verifique se foi exibido a tela "Busca de Entidade"                                      |
+| 4.Após abrir a aba "Busca de Entidade":                                                    |
+| - Digite o nome da Entidade = Casa Nova                                                   |
+| 5.Clique no botão "Buscar"                                                                 |
+| - Verifique se foi exibido na tela a Entidade pesquisada                                   |
+| 6. Selecione a Entidade que deseja atualizar                                              |
+| - Verifique se foi aberta a aba "Atualizar Entidade" com os dados da Entidade selecionada  |
+| 7.Após abrir a aba "Atualizar Entidade":                                                   |
+| - Digite o nome da Entidade inválido = 1212321414#$#$                                     |
+| - Digite o CNPJ inválido = sdasdfsafdfd                                                   |
+| - Digite o Telefone 1 inválido = 1$%$#%$#%$#%                                             |
+| 8.Clique no botão "Atualizar"                                                              |
+| - Verifique se foi mostrado uma mensagem com erro de dados inválidos                       |
+| - Verifique se a aba "Atualizar Entidade" foi fechada                                      |
+| - Verifique se a Entidade não foi atualizada                                               |
+
+| Roteiro Cenário 4                                                                          |
+|--------------------------------------------------------------------------------------------|
+| 1.Assegure que está na tela Principal do Sistema                                           |
+| 2.Assegure que já tenha Entidade cadastrada no Sistema                                     |
+| 3.Selecione a opção "Atualizar Entidade" no Menu Superior                                 |
+| - Verifique se foi exibido a tela "Busca de Entidade"                                      |
+| 4.Após abrir a aba "Busca de Entidade":                                                    |
+| - Digite o nome da Entidade = Casa Nova                                                   |
+| 5.Clique no botão "Buscar"                                                                 |
+| - Verifique se foi exibido na tela a Entidade pesquisada                                   |
+| 6. Selecione a Entidade que deseja atualizar                                              |
+| - Verifique se foi aberta a aba "Atualizar Entidade" com os dados da Entidade selecionada  |
+| 7.Após abrir a aba "Atualizar Entidade":                                                   |
+| - Deixe vazio o nome da Entidade                                                           |
+| - Deixe vazio o CNPJ                                                                      |
+| - Deixe vazio o Telefone 1                                                                |
+| 8.Clique no botão "Atualizar"                                                              |
+| - Verifique se foi mostrado uma mensagem com erro de dados obrigatórios não fornecidos     |
+| - Verifique se a aba "Atualizar Entidade" foi fechada                                      |
+| - Verifique se a Entidade não foi atualizada                                               |
+
+
 
 
 
